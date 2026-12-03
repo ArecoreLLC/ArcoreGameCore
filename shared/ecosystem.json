@@ -265,7 +265,11 @@
         "component": "model-forge",
         "transport": "streamable-http",
         "url": "http://127.0.0.1:{port}/mcp",
-        "connection": "ModelForge must be open with its agent API on; port and token are read from ~/.modelvault/settings.json.",
+        "connection": "ModelForge is started on demand when closed and then stays open; its agent API must be on in Settings; port and token are read from ~/.modelvault/settings.json.",
+        "launch": {
+          "executable": "src-tauri/target/release/arcoremodelforge.exe",
+          "ready_seconds": 60
+        },
         "auth": {
           "type": "bearer",
           "token_env": "ARCORE_MCP_TOKEN_MODEL_FORGE",
@@ -411,7 +415,11 @@
         "component": "sound-core",
         "transport": "streamable-http",
         "url": "http://127.0.0.1:{port}/mcp",
-        "connection": "SoundCore must be open; it writes its current URL and token to service.json in its app data folder. GameCore sound_production routes here.",
+        "connection": "SoundCore is started on demand when closed and then stays open; it writes its current URL and token to service.json in its app data folder. GameCore sound_production routes here.",
+        "launch": {
+          "executable": "src-tauri/target/release/arcore-sound-core.exe",
+          "ready_seconds": 45
+        },
         "auth": {
           "type": "bearer",
           "token_env": "ARCORE_MCP_TOKEN_SOUND_CORE",

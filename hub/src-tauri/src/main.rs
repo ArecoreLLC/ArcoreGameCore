@@ -10,6 +10,7 @@ mod video_bridge;
 mod animation_pipeline;
 mod music;
 mod pipelines;
+mod launchers;
 use serde_json::{json, Value};
 use std::sync::Mutex;
 use store::{Media, Store};
@@ -342,6 +343,21 @@ fn open_project_folder(
         .map_err(|e| e.to_string())?;
     Ok(())
 }
+#[tauri::command]
+fn app_launchers(state: State<AppState>) -> Result<Vec<Value>> {
+    let root = state.lock().map_err(|e| e.to_string())?.root.clone();
+    launchers::list(&root)
+}
+#[tauri::command]
+fn save_app_launcher(id: String, enabled: bool, executable: String, ready_seconds: u64, state: State<AppState>) -> Result<Vec<Value>> {
+    let root = state.lock().map_err(|e| e.to_string())?.root.clone();
+    launchers::save(&root, &id, enabled, &executable, ready_seconds)
+}
+#[tauri::command]
+fn launch_app(id: String, state: State<AppState>) -> Result<Vec<Value>> {
+    let root = state.lock().map_err(|e| e.to_string())?.root.clone();
+    launchers::launch(&root, &id)
+}
 fn main() {
     if std::env::args().any(|arg| arg == "--mcp") {
         if let Err(error) = mcp::run() { eprintln!("{error}"); std::process::exit(1); }
@@ -399,7 +415,10 @@ fn main() {
             set_thumbnail,
             export_presskit,
             backup_library,
-            open_project_folder
+            open_project_folder,
+            app_launchers,
+            save_app_launcher,
+            launch_app
         ])
         .run(tauri::generate_context!())
         .expect("GameCore could not start");
