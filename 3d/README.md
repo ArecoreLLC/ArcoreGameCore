@@ -28,7 +28,7 @@ formation, musical stones, time of day, ambient chatter, route gates, arrival ce
 
 ## Procedural world generation
 
-[3d/procgen](procgen/README.md) holds starter JSON recipes (including `underwater-basin.json` and `canyon-arch.json`) for the [procedural world generation workflow](../workflows/procedural-world-generation/README.md), paired with the [Godot 4 bundle loader](godot/procgen/README.md) and [Unreal 5.x integration guide](unreal/procgen/README.md).
+[3d/procgen](procgen/README.md) holds starter JSON recipes (including `underwater-basin.json` and `canyon-arch.json`) for the [procedural world generation workflow](../workflows/procedural-world-generation/README.md), dressed by the [toon reef module](godot/toon_reef/README.md) underwater and the [toon biome module](godot/toon_biome/README.md) in the open air, and paired with the [Godot 4 bundle loader](godot/procgen/README.md) and [Unreal 5.x integration guide](unreal/procgen/README.md).
 
 ## Painted, animated companions
 
