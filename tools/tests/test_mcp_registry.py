@@ -14,7 +14,7 @@ registry = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(registry)
 
 ECOSYSTEM = json.loads((SCRIPT.parents[1] / 'shared/ecosystem.json').read_text(encoding='utf-8'))
-TOOLS = ['list_categories', 'search_sounds', 'get_sound', 'collect_sounds']
+TOOLS = list(next(s for s in ECOSYSTEM['mcp']['servers'] if s['id'] == 'sound-core')['tools'])
 
 
 def make_handler(token, sse=False, tools=TOOLS):
@@ -108,14 +108,14 @@ class ProbeTests(unittest.TestCase):
                 env = {'ARCORE_MCP_URL_SOUND_CORE': fake.url, 'ARCORE_MCP_TOKEN_SOUND_CORE': 't0k'}
                 result = self.probe(sound_core(), env)
                 self.assertEqual(result['status'], 'passed', result)
-                self.assertEqual(result['tools_found'], 4)
+                self.assertEqual(result['tools_found'], len(TOOLS))
 
     def test_missing_tool_fails(self):
         with FakeServer(token='t0k', tools=TOOLS[:2]) as fake:
             env = {'ARCORE_MCP_URL_SOUND_CORE': fake.url, 'ARCORE_MCP_TOKEN_SOUND_CORE': 't0k'}
             result = self.probe(sound_core(), env)
             self.assertEqual(result['status'], 'failed')
-            self.assertEqual(result['missing_tools'], ['get_sound', 'collect_sounds'])
+            self.assertEqual(result['missing_tools'], TOOLS[2:])
 
     def test_unconfigured_and_unreachable(self):
         self.assertEqual(self.probe(sound_core(), {})['status'], 'not_configured')
