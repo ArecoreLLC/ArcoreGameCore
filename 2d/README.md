@@ -1,6 +1,6 @@
 # 2D systems
 
-Home for reusable 2D controllers, cameras, interactions, starter scenes and engine-specific adapters. This initial scaffold contains a catalog, not implemented new modules.
+Home for reusable 2D controllers, cameras, interactions, starter scenes and engine-specific adapters. The catalog includes the [SVG animal rig runtime](svg/storybook-rigs/README.md) for quadrupeds, birds, serpents and low crawlers.
 
 | Candidate | Contract | Candidate validation |
 |---|---|---|

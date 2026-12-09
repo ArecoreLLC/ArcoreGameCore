@@ -71,6 +71,15 @@ def check_registry(ecosystem):
                 errors.append(f'mcp.servers.{sid}: discovery needs file, url and token_key')
             elif not discovery['url'].startswith(('http://127.0.0.1', '{')):
                 errors.append(f'mcp.servers.{sid}: discovery url must be loopback')
+        launch = server.get('launch')
+        if launch is not None:
+            exe = str(launch.get('executable', '')) if isinstance(launch, dict) else ''
+            if not exe or Path(exe).is_absolute() or '..' in Path(exe).parts:
+                errors.append(f'mcp.servers.{sid}: launch.executable must be a path inside the component folder')
+            elif transport != 'streamable-http':
+                errors.append(f'mcp.servers.{sid}: launch is for desktop HTTP providers (stdio servers start per call)')
+            if not 1 <= int(launch.get('ready_seconds', 60) if isinstance(launch, dict) else 0) <= 300:
+                errors.append(f'mcp.servers.{sid}: launch.ready_seconds must be 1 to 300')
         tools = server.get('tools', [])
         extra = [t for t in server.get('write_tools', []) if tools and t not in tools]
         if extra:
