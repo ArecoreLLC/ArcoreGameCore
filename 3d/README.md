@@ -5,6 +5,10 @@ consumer references and extraction status. Search it through the hub MCP tool
 `reusable_modules`. The [ShammyVerse reuse audit](godot/world_life/REUSE_AUDIT.md)
 covers butterfly spawning/flight, JSON wing types and other candidate procedures.
 
+## Solar system model
+
+The [solar system asset](models/solar-system/README.md) includes a self-contained glTF model of the Sun, the eight planets and Saturn's rings. Named bodies share one diameter scale and can be placed individually in a scene.
+
 ## Godot gameplay music-video recorder
 
 [music_video](godot/music_video/README.md) is the Godot 4 runtime of the
