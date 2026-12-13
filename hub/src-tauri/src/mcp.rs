@@ -106,8 +106,7 @@ pub fn respond(store: &Store, request: Value) -> Option<Value> {
 }
 
 pub fn run() -> Result<(), String> {
-    let root = std::env::var_os("GAMECORE_DATA_DIR").map(std::path::PathBuf::from)
-        .or_else(|| std::env::var_os("APPDATA").map(|p| std::path::PathBuf::from(p).join("com.arcore.gamecore")))
+    let root = crate::gamecore_data_dir()
         .ok_or("Set GAMECORE_DATA_DIR to the GameCore library folder")?;
     let mut store = Store::open(root)?;
     store.seed(include_str!("../../data/catalog.json"), include_str!("../../data/taxonomy.json"), include_str!("../../data/files.jsonl"))?;

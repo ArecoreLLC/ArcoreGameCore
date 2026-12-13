@@ -17,36 +17,31 @@
       "lyrics": "[Intro]\n(sparse ambient layer, quiet pulse)\n[Verse 1 - Exploration Layer]\n(light Synth Bass and Arpeggiator, relaxed Drums)\n[Pre-Chorus - Tension Build]\n(rising Synth Lead, Snare build)\n[Chorus - Combat Layer]\n(full Drums, driving Synth Bass, bright Synth Lead)\n[Bridge - Danger / Boss State]\n(fast minor Arpeggiator, urgent Kick pattern)\n[Outro]\n(resolution back to ambient loop tail)",
       "instruments": [
         {
-          "name": "Synth Lead",
-          "stem": "Synth Lead",
+          "name": "Keyboards",
+          "stem": "Keyboards",
           "keep": true
         },
         {
-          "name": "Synth Bass",
-          "stem": "Synth Bass",
+          "name": "Synth",
+          "stem": "Synth",
+          "keep": true
+        },
+        {
+          "name": "Bass",
+          "stem": "Bass",
           "keep": true
         },
         {
           "name": "Drums",
           "stem": "Drums",
           "keep": true
-        },
-        {
-          "name": "Arpeggiator",
-          "stem": "Arpeggiator",
-          "keep": true
-        },
-        {
-          "name": "Synth Keys",
-          "stem": "Synth Keys",
-          "keep": false
         }
       ],
       "stems_requested": [
-        "Arpeggiator",
+        "Bass",
         "Drums",
-        "Synth Bass",
-        "Synth Lead"
+        "Keyboards",
+        "Synth"
       ],
       "states": [
         {
@@ -75,362 +70,34 @@
         }
       ],
       "suno": {
-        "url": "https://suno.com/song/f65d4a19-a1f8-4a4e-90e6-e6f3a0d2fbbd",
-        "clip_id": "f65d4a19-a1f8-4a4e-90e6-e6f3a0d2fbbd",
-        "stem_group_id": "stemgrp_f0b40912-ba99-4498-805d-779349884d09",
-        "model": "v6 (MCP audio-create + audio-analysis + audio-stems-create mode=twelve)",
-        "generated_at": "2026-11-18T13:56:36Z",
-        "recommended_take": 1,
-        "analysis": {
-          "bpm_detected": 142.1,
-          "key_detected": "E minor",
-          "time_signature": 4,
-          "bars_detected": 83,
-          "recommended_loop_start_bar": 17,
-          "recommended_loop_start_s": 27.215,
-          "recommended_loop_end_s": 81.501,
-          "sections": [
-            {
-              "start_s": 0,
-              "end_s": 15.28,
-              "label": "A"
-            },
-            {
-              "start_s": 15.28,
-              "end_s": 28.88,
-              "label": "B"
-            },
-            {
-              "start_s": 28.88,
-              "end_s": 32.32,
-              "label": "C"
-            },
-            {
-              "start_s": 32.32,
-              "end_s": 41.84,
-              "label": "D"
-            },
-            {
-              "start_s": 41.84,
-              "end_s": 56.08,
-              "label": "E"
-            },
-            {
-              "start_s": 56.08,
-              "end_s": 69.64,
-              "label": "D"
-            },
-            {
-              "start_s": 69.64,
-              "end_s": 74.72,
-              "label": "F"
-            },
-            {
-              "start_s": 74.72,
-              "end_s": 83.2,
-              "label": "F"
-            },
-            {
-              "start_s": 83.2,
-              "end_s": 93.52,
-              "label": "E"
-            },
-            {
-              "start_s": 93.52,
-              "end_s": 111.08,
-              "label": "F"
-            },
-            {
-              "start_s": 111.08,
-              "end_s": 125.24,
-              "label": "G"
-            },
-            {
-              "start_s": 125.24,
-              "end_s": 137.16,
-              "label": "G"
-            },
-            {
-              "start_s": 137.16,
-              "end_s": 140,
-              "label": "A"
-            }
-          ],
-          "labels": {
-            "content:music": 0.878,
-            "genre:electronic": 0.842,
-            "instrument:keyboard_family": 0.717,
-            "instrument:synthesizer": 0.664,
-            "genre:techno": 0.571
-          },
-          "terms": [
-            "song",
-            "female vocals",
-            "synthesizer",
-            "techno"
-          ]
-        },
-        "candidates": [
-          {
-            "take": 1,
-            "clip_id": "f65d4a19-a1f8-4a4e-90e6-e6f3a0d2fbbd",
-            "url": "https://suno.com/song/f65d4a19-a1f8-4a4e-90e6-e6f3a0d2fbbd",
-            "liked": false,
-            "duration_s": 140,
-            "bpm_detected": 142.1,
-            "key_detected": "E minor",
-            "time_signature": 4,
-            "bars_detected": 83,
-            "sections_count": 13,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 15.28,
-                "label": "A"
-              },
-              {
-                "start_s": 15.28,
-                "end_s": 28.88,
-                "label": "B"
-              },
-              {
-                "start_s": 28.88,
-                "end_s": 32.32,
-                "label": "C"
-              },
-              {
-                "start_s": 32.32,
-                "end_s": 41.84,
-                "label": "D"
-              },
-              {
-                "start_s": 41.84,
-                "end_s": 56.08,
-                "label": "E"
-              },
-              {
-                "start_s": 56.08,
-                "end_s": 69.64,
-                "label": "D"
-              },
-              {
-                "start_s": 69.64,
-                "end_s": 74.72,
-                "label": "F"
-              },
-              {
-                "start_s": 74.72,
-                "end_s": 83.2,
-                "label": "F"
-              },
-              {
-                "start_s": 83.2,
-                "end_s": 93.52,
-                "label": "E"
-              },
-              {
-                "start_s": 93.52,
-                "end_s": 111.08,
-                "label": "F"
-              },
-              {
-                "start_s": 111.08,
-                "end_s": 125.24,
-                "label": "G"
-              },
-              {
-                "start_s": 125.24,
-                "end_s": 137.16,
-                "label": "G"
-              },
-              {
-                "start_s": 137.16,
-                "end_s": 140,
-                "label": "A"
-              }
-            ],
-            "labels": {
-              "content:music": 0.878,
-              "genre:electronic": 0.842,
-              "instrument:keyboard_family": 0.717,
-              "instrument:synthesizer": 0.664,
-              "genre:techno": 0.571
-            },
-            "terms": [
-              "song",
-              "female vocals",
-              "synthesizer",
-              "techno"
-            ],
-            "recommended_loop_start_bar": 17,
-            "recommended_loop_start_s": 27.215,
-            "recommended_loop_end_s": 81.501,
-            "quality_score": 16.085,
-            "midi_files": [
-              {
-                "stem": "drums",
-                "audio_id": "007d670b-292e-425e-85a8-17615396553c",
-                "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-drums.mid",
-                "tracks": 2,
-                "notes_count": 2032
-              },
-              {
-                "stem": "keyboard",
-                "audio_id": "25facec4-3f11-41c6-beb8-15bf5c1c57d8",
-                "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-keyboard.mid",
-                "tracks": 1,
-                "notes_count": 3938
-              },
-              {
-                "stem": "brass",
-                "audio_id": "6401fad1-0689-4606-8419-2830c82d4ddc",
-                "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-brass.mid",
-                "tracks": 1,
-                "notes_count": 38
-              },
-              {
-                "stem": "synth",
-                "audio_id": "65071270-0aad-4497-b5cd-d44894e0de85",
-                "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-synth.mid",
-                "tracks": 2,
-                "notes_count": 3635
-              },
-              {
-                "stem": "strings",
-                "audio_id": "7dcb0a1d-d385-4b53-aa85-c104b2d0e188",
-                "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-strings.mid",
-                "tracks": 2,
-                "notes_count": 63
-              },
-              {
-                "stem": "percussion",
-                "audio_id": "962bb44c-d407-4c20-86da-2b5c738cf534",
-                "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-percussion.mid",
-                "tracks": 7,
-                "notes_count": 86
-              },
-              {
-                "stem": "woodwinds",
-                "audio_id": "ad708165-d8e1-4759-a26e-16f92d26de75",
-                "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-woodwinds.mid",
-                "tracks": 9,
-                "notes_count": 293
-              },
-              {
-                "stem": "bass",
-                "audio_id": "df9e05f3-a722-4ec4-9d28-6be78e115990",
-                "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-bass.mid",
-                "tracks": 3,
-                "notes_count": 2616
-              }
-            ]
-          },
-          {
-            "take": 2,
-            "clip_id": "91327524-61c3-464c-8168-5d7a78a2400f",
-            "url": "https://suno.com/song/91327524-61c3-464c-8168-5d7a78a2400f",
-            "liked": false,
-            "duration_s": 78.32,
-            "bpm_detected": 140.5,
-            "key_detected": "E minor",
-            "time_signature": 4,
-            "bars_detected": 46,
-            "sections_count": 7,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 10.92,
-                "label": "A"
-              },
-              {
-                "start_s": 10.92,
-                "end_s": 28,
-                "label": "A"
-              },
-              {
-                "start_s": 28,
-                "end_s": 38.32,
-                "label": "A"
-              },
-              {
-                "start_s": 38.32,
-                "end_s": 55.32,
-                "label": "B"
-              },
-              {
-                "start_s": 55.32,
-                "end_s": 65.6,
-                "label": "C"
-              },
-              {
-                "start_s": 65.6,
-                "end_s": 76.6,
-                "label": "C"
-              },
-              {
-                "start_s": 76.6,
-                "end_s": 78.32,
-                "label": "A"
-              }
-            ],
-            "labels": {
-              "content:music": 0.93,
-              "genre:electronic": 0.887,
-              "instrument:keyboard_family": 0.747,
-              "instrument:synthesizer": 0.682,
-              "arrangement:instrumental": 0.655,
-              "genre:hi_nrg": 0.541,
-              "genre:techno": 0.518
-            },
-            "terms": [
-              "song",
-              "female vocals",
-              "synthesizer",
-              "hi nrg",
-              "techno"
-            ],
-            "recommended_loop_start_bar": 10,
-            "recommended_loop_start_s": 16.044,
-            "recommended_loop_end_s": 70.688,
-            "quality_score": 11.475
-          }
-        ]
+        "url": "X:/Projects/GameMusic/Skybound Sabotage - main theme.zip",
+        "clip_id": "skybound-sabotage-main-theme",
+        "model": "Suno Premier Stem Split (32-bit float 48kHz)",
+        "generated_at": "2026-12-10T22:32:17Z"
       },
       "files": [
         {
-          "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-drums.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-01.wav",
+          "kind": "Keyboards (SW_Music_Keyboards_v001)",
+          "sha256": "b628c4e7bf73d47630081e9b53c7a154c82adde80b6fcd0361e1e98af654abb7"
         },
         {
-          "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-keyboard.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-02.wav",
+          "kind": "Synth (SW_Music_Synth_v001)",
+          "sha256": "61b6a5f0447089f517b4f7e537ded83450052a14949d0006b50271cfb7d5d9ab"
         },
         {
-          "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-brass.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-03.wav",
+          "kind": "Bass (SW_Music_Bass_v001)",
+          "sha256": "83015391f4c418fe8ff57d32b62e6699e401569fbca95cbf8996480f237c3301"
         },
         {
-          "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-synth.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-strings.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-percussion.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-woodwinds.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Skybound-Sabotage/midi/skybound-sabotage-take1-bass.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-04.wav",
+          "kind": "Drums (SW_Music_Drums_v001)",
+          "sha256": "95232a2d06b3de1bc3a5c5e44d229a30e24ade57c2d12b345e10728e85e93052"
         }
       ],
-      "notes": "Generated 2 takes via Suno MCP (v6) & analyzed via 0-credit audio-analysis:\n- Take 1 (f65d4a19-a1f8-4a4e-90e6-e6f3a0d2fbbd): https://suno.com/song/f65d4a19-a1f8-4a4e-90e6-e6f3a0d2fbbd — 140s, detected 142.1 BPM, E minor, 83 bars, 13 sections, loop bars 17..49 (27.215s–81.501s), score=16.085\n- Take 2 (91327524-61c3-464c-8168-5d7a78a2400f): https://suno.com/song/91327524-61c3-464c-8168-5d7a78a2400f — 78.32s, detected 140.5 BPM, E minor, 46 bars, 7 sections, loop bars 10..42 (16.044s–70.688s), score=11.475\nSelected for stem split: Take 1 (f65d4a19-a1f8-4a4e-90e6-e6f3a0d2fbbd) | 12-stem Auto Split group: stemgrp_f0b40912-ba99-4498-805d-779349884d09 (complete)."
+      "notes": "Exported 8-bar loop (bars 30-38, 51.43s-65.14s, 13.71s, 658286 frames @ 48kHz 24-bit) via SonicAlchemist export-adaptive.exe with 0.85s fade-in/fade-out clip envelopes (seam_step <= 0.000003). Integrated into /Game/Audio/Music/SW_Music_*_v001 with 4 states (Explore, Tension, Combat, Boss)."
     },
     {
       "track_id": "skybound-sabotage-B",
@@ -599,5 +266,6 @@
   "scope": "catalog",
   "recommended_archetype": "arcade",
   "recommended_setting": "skyline obstacle race course",
-  "recommendation_reason": "Competitive party obstacle drafting and racing fits energetic 140 BPM arcade leads."
+  "recommendation_reason": "Competitive party obstacle drafting and racing fits energetic 140 BPM arcade leads.",
+  "sonic_alchemist_project": "skybound-sabotage-adaptive"
 }

@@ -22,36 +22,26 @@
           "keep": true
         },
         {
+          "name": "Percussion",
+          "stem": "Percussion",
+          "keep": true
+        },
+        {
+          "name": "Bass",
+          "stem": "Bass",
+          "keep": true
+        },
+        {
           "name": "Brass",
           "stem": "Brass",
           "keep": true
-        },
-        {
-          "name": "Taiko",
-          "stem": "Taiko",
-          "keep": true
-        },
-        {
-          "name": "Timpani",
-          "stem": "Timpani",
-          "keep": true
-        },
-        {
-          "name": "Cello",
-          "stem": "Cello",
-          "keep": false
-        },
-        {
-          "name": "Choir",
-          "stem": "Choir",
-          "keep": false
         }
       ],
       "stems_requested": [
+        "Bass",
         "Brass",
-        "Strings",
-        "Taiko",
-        "Timpani"
+        "Percussion",
+        "Strings"
       ],
       "states": [
         {
@@ -80,349 +70,34 @@
         }
       ],
       "suno": {
-        "url": "https://suno.com/song/d5a5952f-9456-44bf-80bc-c1cc7cef81a7",
-        "clip_id": "d5a5952f-9456-44bf-80bc-c1cc7cef81a7",
-        "stem_group_id": "stemgrp_b3d67717-ddd8-43a5-8467-7a353555b2fd",
-        "model": "v6 (MCP audio-create + audio-analysis + audio-stems-create mode=twelve)",
-        "generated_at": "2026-11-18T13:56:21Z",
-        "recommended_take": 2,
-        "analysis": {
-          "bpm_detected": 115.4,
-          "key_detected": "C minor",
-          "time_signature": 4,
-          "bars_detected": 63,
-          "recommended_loop_start_bar": 13,
-          "recommended_loop_start_s": 25.25,
-          "recommended_loop_end_s": 91.777,
-          "sections": [
-            {
-              "start_s": 0,
-              "end_s": 7.64,
-              "label": "A"
-            },
-            {
-              "start_s": 7.64,
-              "end_s": 37.72,
-              "label": "A"
-            },
-            {
-              "start_s": 37.72,
-              "end_s": 54.36,
-              "label": "A"
-            },
-            {
-              "start_s": 54.36,
-              "end_s": 76.6,
-              "label": "B"
-            },
-            {
-              "start_s": 76.6,
-              "end_s": 94.24,
-              "label": "B"
-            },
-            {
-              "start_s": 94.24,
-              "end_s": 101.36,
-              "label": "A"
-            },
-            {
-              "start_s": 101.36,
-              "end_s": 111.88,
-              "label": "B"
-            },
-            {
-              "start_s": 111.88,
-              "end_s": 118.24,
-              "label": "A"
-            },
-            {
-              "start_s": 118.24,
-              "end_s": 127.68,
-              "label": "B"
-            },
-            {
-              "start_s": 127.68,
-              "end_s": 132.4,
-              "label": "A"
-            }
-          ],
-          "labels": {
-            "arrangement:instrumental": 0.964,
-            "content:music": 0.955,
-            "instrument:percussion_family": 0.66,
-            "instrument:timpani": 0.583,
-            "texture:orchestral": 0.577
-          },
-          "terms": [
-            "instrumental",
-            "no voice",
-            "timpani",
-            "cinematic",
-            "epic",
-            "orchestral"
-          ]
-        },
-        "candidates": [
-          {
-            "take": 1,
-            "clip_id": "f3cf9939-9600-4d2c-9568-bf831e83fe88",
-            "url": "https://suno.com/song/f3cf9939-9600-4d2c-9568-bf831e83fe88",
-            "liked": false,
-            "duration_s": 134.92,
-            "bpm_detected": 116.7,
-            "key_detected": "E minor",
-            "time_signature": 4,
-            "bars_detected": 65,
-            "sections_count": 8,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 7.96,
-                "label": "A"
-              },
-              {
-                "start_s": 7.96,
-                "end_s": 24.08,
-                "label": "A"
-              },
-              {
-                "start_s": 24.08,
-                "end_s": 32.8,
-                "label": "A"
-              },
-              {
-                "start_s": 32.8,
-                "end_s": 45.68,
-                "label": "B"
-              },
-              {
-                "start_s": 45.68,
-                "end_s": 77.24,
-                "label": "B"
-              },
-              {
-                "start_s": 77.24,
-                "end_s": 98.56,
-                "label": "C"
-              },
-              {
-                "start_s": 98.56,
-                "end_s": 123.08,
-                "label": "C"
-              },
-              {
-                "start_s": 123.08,
-                "end_s": 134.92,
-                "label": "A"
-              }
-            ],
-            "labels": {
-              "arrangement:instrumental": 0.951,
-              "content:music": 0.949,
-              "texture:orchestral": 0.572,
-              "instrument:timpani": 0.557
-            },
-            "terms": [
-              "instrumental",
-              "no voice",
-              "timpani",
-              "strings section",
-              "orchestral"
-            ],
-            "recommended_loop_start_bar": 14,
-            "recommended_loop_start_s": 27.16,
-            "recommended_loop_end_s": 92.393,
-            "quality_score": 19.655
-          },
-          {
-            "take": 2,
-            "clip_id": "d5a5952f-9456-44bf-80bc-c1cc7cef81a7",
-            "url": "https://suno.com/song/d5a5952f-9456-44bf-80bc-c1cc7cef81a7",
-            "liked": false,
-            "duration_s": 132.4,
-            "bpm_detected": 115.4,
-            "key_detected": "C minor",
-            "time_signature": 4,
-            "bars_detected": 63,
-            "sections_count": 10,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 7.64,
-                "label": "A"
-              },
-              {
-                "start_s": 7.64,
-                "end_s": 37.72,
-                "label": "A"
-              },
-              {
-                "start_s": 37.72,
-                "end_s": 54.36,
-                "label": "A"
-              },
-              {
-                "start_s": 54.36,
-                "end_s": 76.6,
-                "label": "B"
-              },
-              {
-                "start_s": 76.6,
-                "end_s": 94.24,
-                "label": "B"
-              },
-              {
-                "start_s": 94.24,
-                "end_s": 101.36,
-                "label": "A"
-              },
-              {
-                "start_s": 101.36,
-                "end_s": 111.88,
-                "label": "B"
-              },
-              {
-                "start_s": 111.88,
-                "end_s": 118.24,
-                "label": "A"
-              },
-              {
-                "start_s": 118.24,
-                "end_s": 127.68,
-                "label": "B"
-              },
-              {
-                "start_s": 127.68,
-                "end_s": 132.4,
-                "label": "A"
-              }
-            ],
-            "labels": {
-              "arrangement:instrumental": 0.964,
-              "content:music": 0.955,
-              "instrument:percussion_family": 0.66,
-              "instrument:timpani": 0.583,
-              "texture:orchestral": 0.577
-            },
-            "terms": [
-              "instrumental",
-              "no voice",
-              "timpani",
-              "cinematic",
-              "epic",
-              "orchestral"
-            ],
-            "recommended_loop_start_bar": 13,
-            "recommended_loop_start_s": 25.25,
-            "recommended_loop_end_s": 91.777,
-            "quality_score": 20.38,
-            "midi_files": [
-              {
-                "stem": "synth",
-                "audio_id": "1f84382e-720d-4597-9d22-07d751e8d7b3",
-                "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-synth.mid",
-                "tracks": 3,
-                "notes_count": 1915
-              },
-              {
-                "stem": "brass",
-                "audio_id": "2c24cd3f-923a-4366-85cd-cc649e7cdb75",
-                "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-brass.mid",
-                "tracks": 2,
-                "notes_count": 2180
-              },
-              {
-                "stem": "percussion",
-                "audio_id": "576d231e-c61a-48b5-b1d9-42f871a729af",
-                "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-percussion.mid",
-                "tracks": 5,
-                "notes_count": 283
-              },
-              {
-                "stem": "drums",
-                "audio_id": "57ab781a-9565-4e6a-a145-bb3de7fa30f1",
-                "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-drums.mid",
-                "tracks": 3,
-                "notes_count": 201
-              },
-              {
-                "stem": "woodwinds",
-                "audio_id": "800c3940-b388-4cc4-8bfc-3c725d4cac10",
-                "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-woodwinds.mid",
-                "tracks": 9,
-                "notes_count": 1670
-              },
-              {
-                "stem": "bass",
-                "audio_id": "93d41f02-a750-480d-9050-d397a322d03d",
-                "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-bass.mid",
-                "tracks": 6,
-                "notes_count": 164
-              },
-              {
-                "stem": "guitar",
-                "audio_id": "ba843237-db81-48bf-94f2-c4a70f64e5d6",
-                "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-guitar.mid",
-                "tracks": 1,
-                "notes_count": 346
-              },
-              {
-                "stem": "strings",
-                "audio_id": "c28bc17e-f54c-489f-aa77-7deaf2f51823",
-                "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-strings.mid",
-                "tracks": 1,
-                "notes_count": 2448
-              },
-              {
-                "stem": "keyboard",
-                "audio_id": "c7fd5aba-be13-4ebe-bd0c-c795096d6d6f",
-                "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-keyboard.mid",
-                "tracks": 4,
-                "notes_count": 303
-              }
-            ]
-          }
-        ]
+        "url": "X:/Projects/GameMusic/Lumen-Weaver - main theme.zip",
+        "clip_id": "lumen-weaver-main-theme",
+        "model": "Suno Premier Stem Split (32-bit float 48kHz)",
+        "generated_at": "2026-12-10T22:30:01Z"
       },
       "files": [
         {
-          "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-synth.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-01.wav",
+          "kind": "Strings (SW_Music_Strings_v001)",
+          "sha256": "7133ad57c460a624196dcc5fc68755e203a0a02d11a8e90def60fbf075a6a99a"
         },
         {
-          "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-brass.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-02.wav",
+          "kind": "Percussion (SW_Music_Percussion_v001)",
+          "sha256": "97bb45443ecf240741217506622e24ea75a7f672ef9b62c9ff2b4c813d96162d"
         },
         {
-          "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-percussion.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-03.wav",
+          "kind": "Bass (SW_Music_Bass_v001)",
+          "sha256": "23d2539a0cd92a371d72543c16bdbce57041ddf7070f7545f0e3cd382378e2c3"
         },
         {
-          "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-drums.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-woodwinds.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-bass.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-guitar.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-strings.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Lumen-Weaver/midi/lumen-weaver-take1-keyboard.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-04.wav",
+          "kind": "Brass (SW_Music_Brass_v001)",
+          "sha256": "011b10583356f1ce06b58470ab152fe2ba2822fd0a5243146a5dec3bb58292ac"
         }
       ],
-      "notes": "Generated 2 takes via Suno MCP (v6) & analyzed via 0-credit audio-analysis:\n- Take 1 (f3cf9939-9600-4d2c-9568-bf831e83fe88): https://suno.com/song/f3cf9939-9600-4d2c-9568-bf831e83fe88 — 134.92s, detected 116.7 BPM, E minor, 65 bars, 8 sections, loop bars 14..46 (27.16s–92.393s), score=19.655\n- Take 2 (d5a5952f-9456-44bf-80bc-c1cc7cef81a7): https://suno.com/song/d5a5952f-9456-44bf-80bc-c1cc7cef81a7 — 132.4s, detected 115.4 BPM, C minor, 63 bars, 10 sections, loop bars 13..45 (25.25s–91.777s), score=20.38\nSelected for stem split: Take 2 (d5a5952f-9456-44bf-80bc-c1cc7cef81a7) | 12-stem Auto Split group: stemgrp_b3d67717-ddd8-43a5-8467-7a353555b2fd (complete)."
+      "notes": "Exported 8-bar loop (bars 44-52, 91.83s-108.52s, 16.70s, 801391 frames @ 48kHz 24-bit) via SonicAlchemist export-adaptive.exe with 0.85s fade-in/fade-out clip envelopes (seam_step <= 0.000003). Integrated into /Game/Audio/Music/SW_Music_*_v001 with 4 states (Explore, Tension, Combat, Boss)."
     },
     {
       "track_id": "lumen-weaver-B",
@@ -591,5 +266,6 @@
   "scope": "catalog",
   "recommended_archetype": "dark-fantasy",
   "recommended_setting": "amber cathedral mirror chamber",
-  "recommendation_reason": "Redirecting amber light beams through sacred chambers suits mystical strings and resonant drones."
+  "recommendation_reason": "Redirecting amber light beams through sacred chambers suits mystical strings and resonant drones.",
+  "sonic_alchemist_project": "lumen-weaver-adaptive"
 }

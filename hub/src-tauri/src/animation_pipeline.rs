@@ -21,8 +21,7 @@ impl Drop for Lock { fn drop(&mut self) { let _=std::fs::remove_file(&self.0); }
 pub fn call(args: &Value) -> Result<Value, String> {
     let action=args["action"].as_str().ok_or("action required")?;
     if !["start","status","cancel"].contains(&action) { return Err("Unknown pipeline action".into()); }
-    let root=std::env::var_os("GAMECORE_DATA_DIR").map(PathBuf::from)
-        .or_else(||std::env::var_os("APPDATA").map(|p|PathBuf::from(p).join("com.arcore.gamecore")))
+    let root=crate::gamecore_data_dir()
         .ok_or("GameCore data directory unavailable")?.join("animation-runs");
     std::fs::create_dir_all(&root).map_err(|e|e.to_string())?;
     let id=if action=="start" { uuid::Uuid::new_v4().to_string() }

@@ -22,36 +22,26 @@
           "keep": true
         },
         {
+          "name": "Percussion",
+          "stem": "Percussion",
+          "keep": true
+        },
+        {
           "name": "Brass",
           "stem": "Brass",
           "keep": true
         },
         {
-          "name": "Taiko",
-          "stem": "Taiko",
+          "name": "Drums",
+          "stem": "Drums",
           "keep": true
-        },
-        {
-          "name": "Timpani",
-          "stem": "Timpani",
-          "keep": true
-        },
-        {
-          "name": "Cello",
-          "stem": "Cello",
-          "keep": false
-        },
-        {
-          "name": "Choir",
-          "stem": "Choir",
-          "keep": false
         }
       ],
       "stems_requested": [
         "Brass",
-        "Strings",
-        "Taiko",
-        "Timpani"
+        "Drums",
+        "Percussion",
+        "Strings"
       ],
       "states": [
         {
@@ -80,360 +70,34 @@
         }
       ],
       "suno": {
-        "url": "https://suno.com/song/4026cb1c-0099-4c78-840d-3aa227cd6630",
-        "clip_id": "4026cb1c-0099-4c78-840d-3aa227cd6630",
-        "stem_group_id": "stemgrp_a7972b30-706f-4049-89ea-1fdc4f580fe8",
-        "model": "v6 (MCP audio-create + audio-analysis + audio-stems-create mode=twelve)",
-        "generated_at": "2026-11-18T13:10:42Z",
-        "recommended_take": 1,
-        "analysis": {
-          "bpm_detected": 115.8,
-          "key_detected": "D minor",
-          "time_signature": 4,
-          "bars_detected": 89,
-          "recommended_loop_start_bar": 18,
-          "recommended_loop_start_s": 35.372,
-          "recommended_loop_end_s": 101.556,
-          "sections": [
-            {
-              "start_s": 0,
-              "end_s": 16.72,
-              "label": "A"
-            },
-            {
-              "start_s": 16.72,
-              "end_s": 35.08,
-              "label": "A"
-            },
-            {
-              "start_s": 35.08,
-              "end_s": 56.04,
-              "label": "B"
-            },
-            {
-              "start_s": 56.04,
-              "end_s": 76.88,
-              "label": "B"
-            },
-            {
-              "start_s": 76.88,
-              "end_s": 93.32,
-              "label": "A"
-            },
-            {
-              "start_s": 93.32,
-              "end_s": 107.76,
-              "label": "B"
-            },
-            {
-              "start_s": 107.76,
-              "end_s": 126.36,
-              "label": "B"
-            },
-            {
-              "start_s": 126.36,
-              "end_s": 167.76,
-              "label": "B"
-            },
-            {
-              "start_s": 167.76,
-              "end_s": 187.04,
-              "label": "A"
-            }
-          ],
-          "labels": {
-            "arrangement:instrumental": 0.973,
-            "content:music": 0.954,
-            "instrument:percussion_family": 0.69,
-            "instrument:keyboard_family": 0.639,
-            "instrument:timpani": 0.614,
-            "texture:orchestral": 0.578
-          },
-          "terms": [
-            "instrumental",
-            "no voice",
-            "timpani",
-            "orchestral"
-          ]
-        },
-        "candidates": [
-          {
-            "take": 1,
-            "clip_id": "4026cb1c-0099-4c78-840d-3aa227cd6630",
-            "url": "https://suno.com/song/4026cb1c-0099-4c78-840d-3aa227cd6630",
-            "liked": true,
-            "duration_s": 187.04,
-            "bpm_detected": 115.8,
-            "key_detected": "D minor",
-            "time_signature": 4,
-            "bars_detected": 89,
-            "sections_count": 9,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 16.72,
-                "label": "A"
-              },
-              {
-                "start_s": 16.72,
-                "end_s": 35.08,
-                "label": "A"
-              },
-              {
-                "start_s": 35.08,
-                "end_s": 56.04,
-                "label": "B"
-              },
-              {
-                "start_s": 56.04,
-                "end_s": 76.88,
-                "label": "B"
-              },
-              {
-                "start_s": 76.88,
-                "end_s": 93.32,
-                "label": "A"
-              },
-              {
-                "start_s": 93.32,
-                "end_s": 107.76,
-                "label": "B"
-              },
-              {
-                "start_s": 107.76,
-                "end_s": 126.36,
-                "label": "B"
-              },
-              {
-                "start_s": 126.36,
-                "end_s": 167.76,
-                "label": "B"
-              },
-              {
-                "start_s": 167.76,
-                "end_s": 187.04,
-                "label": "A"
-              }
-            ],
-            "labels": {
-              "arrangement:instrumental": 0.973,
-              "content:music": 0.954,
-              "instrument:percussion_family": 0.69,
-              "instrument:keyboard_family": 0.639,
-              "instrument:timpani": 0.614,
-              "texture:orchestral": 0.578
-            },
-            "terms": [
-              "instrumental",
-              "no voice",
-              "timpani",
-              "orchestral"
-            ],
-            "recommended_loop_start_bar": 18,
-            "recommended_loop_start_s": 35.372,
-            "recommended_loop_end_s": 101.556,
-            "quality_score": 23.21,
-            "midi_files": [
-              {
-                "stem": "drums",
-                "audio_id": "1122fd1f-d3db-4ecd-a194-ecf981c2391b",
-                "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-drums.mid",
-                "tracks": 6,
-                "notes_count": 657
-              },
-              {
-                "stem": "guitar",
-                "audio_id": "15becc53-72f9-49b9-a5b0-6f04c551cdee",
-                "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-guitar.mid",
-                "tracks": 3,
-                "notes_count": 333
-              },
-              {
-                "stem": "woodwinds",
-                "audio_id": "3738ffe3-1bf2-4bda-867b-942af974a945",
-                "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-woodwinds.mid",
-                "tracks": 7,
-                "notes_count": 451
-              },
-              {
-                "stem": "percussion",
-                "audio_id": "3ed5a5ca-1af8-4a8a-8894-c5fc52a1aa6d",
-                "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-percussion.mid",
-                "tracks": 13,
-                "notes_count": 1042
-              },
-              {
-                "stem": "synth",
-                "audio_id": "48092e16-c331-4c4a-b6b2-ce16dae96bce",
-                "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-synth.mid",
-                "tracks": 10,
-                "notes_count": 3141
-              },
-              {
-                "stem": "strings",
-                "audio_id": "544aacb3-7d3d-41b6-9646-8d72a7ea902e",
-                "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-strings.mid",
-                "tracks": 1,
-                "notes_count": 1763
-              },
-              {
-                "stem": "brass",
-                "audio_id": "70738c40-2724-4930-bd0c-02eb74d37d32",
-                "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-brass.mid",
-                "tracks": 4,
-                "notes_count": 3076
-              },
-              {
-                "stem": "bass",
-                "audio_id": "87db128b-4c92-472c-9b7c-0999e48c39bd",
-                "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-bass.mid",
-                "tracks": 8,
-                "notes_count": 441
-              },
-              {
-                "stem": "keyboard",
-                "audio_id": "8a2e4ef6-7cec-4072-b479-1d8cae4d0edd",
-                "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-keyboard.mid",
-                "tracks": 3,
-                "notes_count": 191
-              }
-            ]
-          },
-          {
-            "take": 2,
-            "clip_id": "ac676f72-edc2-41c7-a74c-eb25f9db9386",
-            "url": "https://suno.com/song/ac676f72-edc2-41c7-a74c-eb25f9db9386",
-            "liked": false,
-            "duration_s": 183.24,
-            "bpm_detected": 116.3,
-            "key_detected": "G minor",
-            "time_signature": 4,
-            "bars_detected": 87,
-            "sections_count": 12,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 17.88,
-                "label": "A"
-              },
-              {
-                "start_s": 17.88,
-                "end_s": 42.6,
-                "label": "A"
-              },
-              {
-                "start_s": 42.6,
-                "end_s": 58,
-                "label": "B"
-              },
-              {
-                "start_s": 58,
-                "end_s": 72.36,
-                "label": "B"
-              },
-              {
-                "start_s": 72.36,
-                "end_s": 100.88,
-                "label": "B"
-              },
-              {
-                "start_s": 100.88,
-                "end_s": 107.96,
-                "label": "A"
-              },
-              {
-                "start_s": 107.96,
-                "end_s": 118.84,
-                "label": "B"
-              },
-              {
-                "start_s": 118.84,
-                "end_s": 132.96,
-                "label": "B"
-              },
-              {
-                "start_s": 132.96,
-                "end_s": 152,
-                "label": "B"
-              },
-              {
-                "start_s": 152,
-                "end_s": 159.04,
-                "label": "A"
-              },
-              {
-                "start_s": 159.04,
-                "end_s": 176.52,
-                "label": "A"
-              },
-              {
-                "start_s": 176.52,
-                "end_s": 183.24,
-                "label": "A"
-              }
-            ],
-            "labels": {
-              "arrangement:instrumental": 0.961,
-              "content:music": 0.957,
-              "instrument:percussion_family": 0.681,
-              "instrument:bowed_string_family": 0.631,
-              "instrument:timpani": 0.589,
-              "texture:orchestral": 0.559
-            },
-            "terms": [
-              "instrumental",
-              "no voice",
-              "timpani",
-              "cinematic",
-              "epic",
-              "orchestral"
-            ],
-            "recommended_loop_start_bar": 18,
-            "recommended_loop_start_s": 35.41,
-            "recommended_loop_end_s": 100.802,
-            "quality_score": 18.615
-          }
-        ]
+        "url": "X:/Projects/GameMusic/Echo-Forge - main theme.zip",
+        "clip_id": "echo-forge-main-theme",
+        "model": "Suno Premier Stem Split (32-bit float 48kHz)",
+        "generated_at": "2026-12-10T22:31:03Z"
       },
       "files": [
         {
-          "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-drums.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-01.wav",
+          "kind": "Strings (SW_Music_Strings_v001)",
+          "sha256": "60c89d8f15713c40dfef127a7ec596fc231f95b9b0ccf4d44e0968d1295afa01"
         },
         {
-          "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-guitar.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-02.wav",
+          "kind": "Percussion (SW_Music_Percussion_v001)",
+          "sha256": "c977f779cf9d1d6a88a1371d5c8ca3c127cae3a907092bde0495842ab67f2669"
         },
         {
-          "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-woodwinds.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-03.wav",
+          "kind": "Brass (SW_Music_Brass_v001)",
+          "sha256": "5f377460c9e431f856557359a291059ce51fc7742ce251c103eac1fc537f0f48"
         },
         {
-          "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-percussion.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-synth.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-strings.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-brass.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-bass.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Echo-Forge/midi/echo-forge-take1-keyboard.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-04.wav",
+          "kind": "Drums (SW_Music_Drums_v001)",
+          "sha256": "f09ca9a284ee38b7de24d35164912abc0f304d7b00707e56f57e1fb6225b0a12"
         }
       ],
-      "notes": "Generated 2 takes via Suno MCP (v6) & analyzed via 0-credit audio-analysis:\n- Take 1 (4026cb1c-0099-4c78-840d-3aa227cd6630, Liked): https://suno.com/song/4026cb1c-0099-4c78-840d-3aa227cd6630 — 187.04s, detected 115.8 BPM, D minor, 89 bars, 9 sections, loop bars 18..50 (35.372s–101.556s), score=23.21\n- Take 2 (ac676f72-edc2-41c7-a74c-eb25f9db9386): https://suno.com/song/ac676f72-edc2-41c7-a74c-eb25f9db9386 — 183.24s, detected 116.3 BPM, G minor, 87 bars, 12 sections, loop bars 18..50 (35.41s–100.802s), score=18.615\nSelected for stem split: Take 1 (4026cb1c-0099-4c78-840d-3aa227cd6630) | 12-stem Auto Split group: stemgrp_a7972b30-706f-4049-89ea-1fdc4f580fe8 (complete)."
+      "notes": "Exported 8-bar loop (bars 62-70, 129.39s-146.09s, 16.70s, 801391 frames @ 48kHz 24-bit) via SonicAlchemist export-adaptive.exe with 0.85s fade-in/fade-out clip envelopes (seam_step <= 0.000002). Integrated into /Game/Audio/Music/SW_Music_*_v001 with 4 states (Explore, Tension, Combat, Boss)."
     },
     {
       "track_id": "echo-forge-B",
@@ -602,5 +266,6 @@
   "scope": "catalog",
   "recommended_archetype": "dark-fantasy",
   "recommended_setting": "ancient resonant cavern & world-organ",
-  "recommendation_reason": "Restoring a cavernous World-Organ through resonance puzzles suits haunting choir and low brass."
+  "recommendation_reason": "Restoring a cavernous World-Organ through resonance puzzles suits haunting choir and low brass.",
+  "sonic_alchemist_project": "echo-forge-adaptive"
 }

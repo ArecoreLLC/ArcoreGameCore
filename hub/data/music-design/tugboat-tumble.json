@@ -17,41 +17,31 @@
       "lyrics": "[Intro]\n(sparse ambient layer, quiet pulse)\n[Verse 1 - Exploration Layer]\n(fingerpicked Acoustic Guitar, gentle Marimba melody)\n[Pre-Chorus - Tension Build]\n(soft Glockenspiel top-line, warm Upright Bass pulse)\n[Chorus - Combat Layer]\n(full cozy rhythm section, bouncing Upright Bass, upbeat brush Drums)\n[Bridge - Danger / Boss State]\n(slightly melancholic shift, minor chord Acoustic Guitar, solo Flute)\n[Outro]\n(resolution back to ambient loop tail)",
       "instruments": [
         {
-          "name": "Acoustic Guitar",
-          "stem": "Acoustic Guitar",
+          "name": "Guitar",
+          "stem": "Guitar",
           "keep": true
         },
         {
-          "name": "Marimba",
-          "stem": "Marimba",
+          "name": "Woodwinds",
+          "stem": "Woodwinds",
           "keep": true
         },
         {
-          "name": "Upright Bass",
-          "stem": "Upright Bass",
+          "name": "Bass",
+          "stem": "Bass",
           "keep": true
         },
         {
           "name": "Drums",
           "stem": "Drums",
           "keep": true
-        },
-        {
-          "name": "Glockenspiel",
-          "stem": "Glockenspiel",
-          "keep": false
-        },
-        {
-          "name": "Flute",
-          "stem": "Flute",
-          "keep": false
         }
       ],
       "stems_requested": [
-        "Acoustic Guitar",
+        "Bass",
         "Drums",
-        "Marimba",
-        "Upright Bass"
+        "Guitar",
+        "Woodwinds"
       ],
       "states": [
         {
@@ -80,280 +70,34 @@
         }
       ],
       "suno": {
-        "url": "https://suno.com/song/561e2784-c1c1-4bd4-a929-cf23cfa761e2",
-        "clip_id": "561e2784-c1c1-4bd4-a929-cf23cfa761e2",
-        "stem_group_id": "stemgrp_5ea1475c-40c6-4ff3-a5aa-226ffea297cc",
-        "model": "v6 (MCP audio-create + audio-analysis + audio-stems-create mode=twelve)",
-        "generated_at": "2026-11-18T13:57:11Z",
-        "recommended_take": 2,
-        "analysis": {
-          "bpm_detected": 187.5,
-          "key_detected": "G major",
-          "time_signature": 4,
-          "bars_detected": 104,
-          "recommended_loop_start_bar": 21,
-          "recommended_loop_start_s": 26.076,
-          "recommended_loop_end_s": 67.036,
-          "sections": [
-            {
-              "start_s": 0,
-              "end_s": 10.24,
-              "label": "A"
-            },
-            {
-              "start_s": 10.24,
-              "end_s": 21.48,
-              "label": "B"
-            },
-            {
-              "start_s": 21.48,
-              "end_s": 38.88,
-              "label": "B"
-            },
-            {
-              "start_s": 38.88,
-              "end_s": 49,
-              "label": "C"
-            },
-            {
-              "start_s": 49,
-              "end_s": 71.68,
-              "label": "D"
-            },
-            {
-              "start_s": 71.68,
-              "end_s": 87.56,
-              "label": "D"
-            },
-            {
-              "start_s": 87.56,
-              "end_s": 102.72,
-              "label": "A"
-            },
-            {
-              "start_s": 102.72,
-              "end_s": 117.12,
-              "label": "D"
-            },
-            {
-              "start_s": 117.12,
-              "end_s": 126.04,
-              "label": "D"
-            },
-            {
-              "start_s": 126.04,
-              "end_s": 132,
-              "label": "A"
-            }
-          ],
-          "labels": {
-            "arrangement:instrumental": 0.979,
-            "content:music": 0.968,
-            "instrument:woodwind_family": 0.708
-          },
-          "terms": [
-            "instrumental",
-            "no voice",
-            "flute",
-            "orchestral"
-          ]
-        },
-        "candidates": [
-          {
-            "take": 1,
-            "clip_id": "8d834c46-1de2-4a7f-a01c-631c799d9e24",
-            "url": "https://suno.com/song/8d834c46-1de2-4a7f-a01c-631c799d9e24",
-            "liked": false,
-            "duration_s": 136.68,
-            "bpm_detected": 186.9,
-            "key_detected": "G major",
-            "time_signature": 4,
-            "bars_detected": 107,
-            "sections_count": 9,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 16.52,
-                "label": "A"
-              },
-              {
-                "start_s": 16.52,
-                "end_s": 42.16,
-                "label": "B"
-              },
-              {
-                "start_s": 42.16,
-                "end_s": 62.28,
-                "label": "B"
-              },
-              {
-                "start_s": 62.28,
-                "end_s": 82.8,
-                "label": "B"
-              },
-              {
-                "start_s": 82.8,
-                "end_s": 94.2,
-                "label": "A"
-              },
-              {
-                "start_s": 94.2,
-                "end_s": 104.12,
-                "label": "B"
-              },
-              {
-                "start_s": 104.12,
-                "end_s": 123.8,
-                "label": "B"
-              },
-              {
-                "start_s": 123.8,
-                "end_s": 135.64,
-                "label": "A"
-              },
-              {
-                "start_s": 135.64,
-                "end_s": 136.68,
-                "label": "A"
-              }
-            ],
-            "labels": {
-              "arrangement:instrumental": 0.958,
-              "content:music": 0.954,
-              "instrument:plucked_string_family": 0.772,
-              "instrument:mandolin": 0.55
-            },
-            "terms": [
-              "song",
-              "female vocals",
-              "mandolin",
-              "guitar",
-              "folk"
-            ],
-            "recommended_loop_start_bar": 22,
-            "recommended_loop_start_s": 27.389,
-            "recommended_loop_end_s": 68.527,
-            "quality_score": 19.962
-          },
-          {
-            "take": 2,
-            "clip_id": "561e2784-c1c1-4bd4-a929-cf23cfa761e2",
-            "url": "https://suno.com/song/561e2784-c1c1-4bd4-a929-cf23cfa761e2",
-            "liked": false,
-            "duration_s": 132,
-            "bpm_detected": 187.5,
-            "key_detected": "G major",
-            "time_signature": 4,
-            "bars_detected": 104,
-            "sections_count": 10,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 10.24,
-                "label": "A"
-              },
-              {
-                "start_s": 10.24,
-                "end_s": 21.48,
-                "label": "B"
-              },
-              {
-                "start_s": 21.48,
-                "end_s": 38.88,
-                "label": "B"
-              },
-              {
-                "start_s": 38.88,
-                "end_s": 49,
-                "label": "C"
-              },
-              {
-                "start_s": 49,
-                "end_s": 71.68,
-                "label": "D"
-              },
-              {
-                "start_s": 71.68,
-                "end_s": 87.56,
-                "label": "D"
-              },
-              {
-                "start_s": 87.56,
-                "end_s": 102.72,
-                "label": "A"
-              },
-              {
-                "start_s": 102.72,
-                "end_s": 117.12,
-                "label": "D"
-              },
-              {
-                "start_s": 117.12,
-                "end_s": 126.04,
-                "label": "D"
-              },
-              {
-                "start_s": 126.04,
-                "end_s": 132,
-                "label": "A"
-              }
-            ],
-            "labels": {
-              "arrangement:instrumental": 0.979,
-              "content:music": 0.968,
-              "instrument:woodwind_family": 0.708
-            },
-            "terms": [
-              "instrumental",
-              "no voice",
-              "flute",
-              "orchestral"
-            ],
-            "recommended_loop_start_bar": 21,
-            "recommended_loop_start_s": 26.076,
-            "recommended_loop_end_s": 67.036,
-            "quality_score": 20.328,
-            "midi_files": [
-              {
-                "stem": "guitar",
-                "audio_id": "05d59a81-a737-486c-8eb5-6a3ca5423902",
-                "path": "X:/Projects/GameMusic/Tugboat-Tumble/midi/tugboat-tumble-take1-guitar.mid",
-                "tracks": 3,
-                "notes_count": 2351
-              },
-              {
-                "stem": "drums",
-                "audio_id": "8c3995ca-0d49-4ff1-aa0e-5694e15ab671",
-                "path": "X:/Projects/GameMusic/Tugboat-Tumble/midi/tugboat-tumble-take1-drums.mid",
-                "tracks": 5,
-                "notes_count": 963
-              },
-              {
-                "stem": "bass",
-                "audio_id": "a22a1c48-f2a9-45da-bbb7-2b12006d7e98",
-                "path": "X:/Projects/GameMusic/Tugboat-Tumble/midi/tugboat-tumble-take1-bass.mid",
-                "tracks": 3,
-                "notes_count": 433
-              }
-            ]
-          }
-        ]
+        "url": "X:/Projects/GameMusic/Tugboat Tumble - main theme.zip",
+        "clip_id": "tugboat-tumble-main-theme",
+        "model": "Suno Premier Stem Split (32-bit float 48kHz)",
+        "generated_at": "2026-12-10T22:32:28Z"
       },
       "files": [
         {
-          "path": "X:/Projects/GameMusic/Tugboat-Tumble/midi/tugboat-tumble-take1-guitar.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-01.wav",
+          "kind": "Guitar (SW_Music_Guitar_v001)",
+          "sha256": "9678b486d484aefe20049eebe29d17251bac345a1edb8c97588e0b2701c4b566"
         },
         {
-          "path": "X:/Projects/GameMusic/Tugboat-Tumble/midi/tugboat-tumble-take1-drums.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-02.wav",
+          "kind": "Woodwinds (SW_Music_Woodwinds_v001)",
+          "sha256": "8fc2461d2b8f617cd63ef01eb41b4cc069e8e6e94039fa385543998c60a72b19"
         },
         {
-          "path": "X:/Projects/GameMusic/Tugboat-Tumble/midi/tugboat-tumble-take1-bass.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-03.wav",
+          "kind": "Bass (SW_Music_Bass_v001)",
+          "sha256": "1723499bd39a431ed101ff0a0db4e341bd6c72a9975e45d3f9bc1bec95d8d01d"
+        },
+        {
+          "path": "Media/Audio/Sonic-v001/Export/layer-04.wav",
+          "kind": "Drums (SW_Music_Drums_v001)",
+          "sha256": "9edce3b158fee11d60ae01f2459bb42d785b26d0df6076d0aeee0f9d35c3ad1a"
         }
       ],
-      "notes": "Generated 2 takes via Suno MCP (v6) & analyzed via 0-credit audio-analysis:\n- Take 1 (8d834c46-1de2-4a7f-a01c-631c799d9e24): https://suno.com/song/8d834c46-1de2-4a7f-a01c-631c799d9e24 — 136.68s, detected 186.9 BPM, G major, 107 bars, 9 sections, loop bars 22..54 (27.389s–68.527s), score=19.962\n- Take 2 (561e2784-c1c1-4bd4-a929-cf23cfa761e2): https://suno.com/song/561e2784-c1c1-4bd4-a929-cf23cfa761e2 — 132s, detected 187.5 BPM, G major, 104 bars, 10 sections, loop bars 21..53 (26.076s–67.036s), score=20.328\nSelected for stem split: Take 2 (561e2784-c1c1-4bd4-a929-cf23cfa761e2) | 12-stem Auto Split group: stemgrp_5ea1475c-40c6-4ff3-a5aa-226ffea297cc (complete)."
+      "notes": "Exported 8-bar loop (bars 40-48, 104.35s-125.22s, 20.87s, 1001739 frames @ 48kHz 24-bit) via SonicAlchemist export-adaptive.exe with 0.85s fade-in/fade-out clip envelopes (seam_step <= 0.000002). Integrated into /Game/Audio/Music/SW_Music_*_v001 with 4 states (Explore, Tension, Combat, Boss)."
     },
     {
       "track_id": "tugboat-tumble-B",
@@ -522,5 +266,6 @@
   "scope": "catalog",
   "recommended_archetype": "cozy",
   "recommended_setting": "breezy harbor & salvage bay",
-  "recommendation_reason": "Winching salvage and balancing a harbor tugboat fits nautical-acoustic guitar and brush drums."
+  "recommendation_reason": "Winching salvage and balancing a harbor tugboat fits nautical-acoustic guitar and brush drums.",
+  "sonic_alchemist_project": "tugboat-tumble-adaptive"
 }

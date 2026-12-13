@@ -327,8 +327,10 @@ pub fn discover_provider_catalogs() -> Value {
     }
 
     // 2. ArcoreSoundCore
-    if let Some(appdata) = std::env::var_os("APPDATA") {
-        let sc_dir = PathBuf::from(appdata).join("com.arcore.soundcore");
+    if let Some(sc_dir) = std::env::var_os("SOUNDCORE_DATA").map(PathBuf::from).or_else(|| {
+        if cfg!(windows) { Some(PathBuf::from(r"X:\Projects\ArcoreSoundCore\data")) }
+        else { std::env::var_os("APPDATA").map(|p| PathBuf::from(p).join("com.arcore.soundcore")) }
+    }) {
         let sc_db = sc_dir.join("library.sqlite3");
         if sc_db.is_file() {
             if let Ok(conn) = Connection::open_with_flags(&sc_db, OpenFlags::SQLITE_OPEN_READ_ONLY)
