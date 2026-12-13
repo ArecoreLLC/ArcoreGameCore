@@ -6,3 +6,6 @@ src-tauri/gen/
 test-results/
 *.local
 src-tauri/target-json-export/
+
+# Local application data
+/data-local/

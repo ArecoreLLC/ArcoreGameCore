@@ -17,36 +17,31 @@
       "lyrics": "[Intro]\n(sparse ambient layer, quiet pulse)\n[Verse 1 - Exploration Layer]\n(light Synth Bass and Arpeggiator, relaxed Drums)\n[Pre-Chorus - Tension Build]\n(rising Synth Lead, Snare build)\n[Chorus - Combat Layer]\n(full Drums, driving Synth Bass, bright Synth Lead)\n[Bridge - Danger / Boss State]\n(fast minor Arpeggiator, urgent Kick pattern)\n[Outro]\n(resolution back to ambient loop tail)",
       "instruments": [
         {
-          "name": "Synth Lead",
-          "stem": "Synth Lead",
+          "name": "Keyboards",
+          "stem": "Keyboards",
           "keep": true
         },
         {
-          "name": "Synth Bass",
-          "stem": "Synth Bass",
+          "name": "Synth",
+          "stem": "Synth",
+          "keep": true
+        },
+        {
+          "name": "Bass",
+          "stem": "Bass",
           "keep": true
         },
         {
           "name": "Drums",
           "stem": "Drums",
           "keep": true
-        },
-        {
-          "name": "Arpeggiator",
-          "stem": "Arpeggiator",
-          "keep": true
-        },
-        {
-          "name": "Synth Keys",
-          "stem": "Synth Keys",
-          "keep": false
         }
       ],
       "stems_requested": [
-        "Arpeggiator",
+        "Bass",
         "Drums",
-        "Synth Bass",
-        "Synth Lead"
+        "Keyboards",
+        "Synth"
       ],
       "states": [
         {
@@ -75,252 +70,34 @@
         }
       ],
       "suno": {
-        "url": "https://suno.com/song/38fd1b7b-eebe-4896-b8b8-e88f63083d6c",
-        "clip_id": "38fd1b7b-eebe-4896-b8b8-e88f63083d6c",
-        "stem_group_id": "stemgrp_deee0c1d-3d78-46ce-bce9-12eeb87237ad",
-        "model": "v6 (MCP audio-create + audio-analysis + audio-stems-create mode=twelve)",
-        "generated_at": "2026-11-18T13:56:31Z",
-        "recommended_take": 1,
-        "analysis": {
-          "bpm_detected": 143.1,
-          "key_detected": "E minor",
-          "time_signature": 4,
-          "bars_detected": 36,
-          "recommended_loop_start_bar": 4,
-          "recommended_loop_start_s": 5.024,
-          "recommended_loop_end_s": 58.692,
-          "sections": [
-            {
-              "start_s": 0,
-              "end_s": 13.36,
-              "label": "A"
-            },
-            {
-              "start_s": 13.36,
-              "end_s": 26.4,
-              "label": "B"
-            },
-            {
-              "start_s": 26.4,
-              "end_s": 33.8,
-              "label": "C"
-            },
-            {
-              "start_s": 33.8,
-              "end_s": 36.88,
-              "label": "C"
-            },
-            {
-              "start_s": 36.88,
-              "end_s": 53.64,
-              "label": "B"
-            },
-            {
-              "start_s": 53.64,
-              "end_s": 60.12,
-              "label": "D"
-            }
-          ],
-          "labels": {
-            "content:music": 0.828,
-            "instrument:keyboard_family": 0.641
-          },
-          "terms": [
-            "instrumental",
-            "no voice",
-            "synthesizer",
-            "electronic"
-          ]
-        },
-        "candidates": [
-          {
-            "take": 1,
-            "clip_id": "38fd1b7b-eebe-4896-b8b8-e88f63083d6c",
-            "url": "https://suno.com/song/38fd1b7b-eebe-4896-b8b8-e88f63083d6c",
-            "liked": false,
-            "duration_s": 60.12,
-            "bpm_detected": 143.1,
-            "key_detected": "E minor",
-            "time_signature": 4,
-            "bars_detected": 36,
-            "sections_count": 6,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 13.36,
-                "label": "A"
-              },
-              {
-                "start_s": 13.36,
-                "end_s": 26.4,
-                "label": "B"
-              },
-              {
-                "start_s": 26.4,
-                "end_s": 33.8,
-                "label": "C"
-              },
-              {
-                "start_s": 33.8,
-                "end_s": 36.88,
-                "label": "C"
-              },
-              {
-                "start_s": 36.88,
-                "end_s": 53.64,
-                "label": "B"
-              },
-              {
-                "start_s": 53.64,
-                "end_s": 60.12,
-                "label": "D"
-              }
-            ],
-            "labels": {
-              "content:music": 0.828,
-              "instrument:keyboard_family": 0.641
-            },
-            "terms": [
-              "instrumental",
-              "no voice",
-              "synthesizer",
-              "electronic"
-            ],
-            "recommended_loop_start_bar": 4,
-            "recommended_loop_start_s": 5.024,
-            "recommended_loop_end_s": 58.692,
-            "quality_score": 8.335,
-            "midi_files": [
-              {
-                "stem": "keyboard",
-                "audio_id": "0b94d446-356f-479c-b42a-aeb63ba17c98",
-                "path": "X:/Projects/GameMusic/Pocket-Fort-Patrol/midi/pocket-fort-patrol-take1-keyboard.mid",
-                "tracks": 1,
-                "notes_count": 1474
-              },
-              {
-                "stem": "bass",
-                "audio_id": "1dd4b360-2290-45d3-920d-92acba652271",
-                "path": "X:/Projects/GameMusic/Pocket-Fort-Patrol/midi/pocket-fort-patrol-take1-bass.mid",
-                "tracks": 2,
-                "notes_count": 1190
-              },
-              {
-                "stem": "percussion",
-                "audio_id": "23015dea-99f1-45e6-baff-43bcd5f95399",
-                "path": "X:/Projects/GameMusic/Pocket-Fort-Patrol/midi/pocket-fort-patrol-take1-percussion.mid",
-                "tracks": 5,
-                "notes_count": 392
-              },
-              {
-                "stem": "drums",
-                "audio_id": "23dfb4f2-d044-4ae3-a640-9ed11df624c4",
-                "path": "X:/Projects/GameMusic/Pocket-Fort-Patrol/midi/pocket-fort-patrol-take1-drums.mid",
-                "tracks": 8,
-                "notes_count": 1062
-              },
-              {
-                "stem": "brass",
-                "audio_id": "df8137c1-d650-455f-949b-4943123f7ba5",
-                "path": "X:/Projects/GameMusic/Pocket-Fort-Patrol/midi/pocket-fort-patrol-take1-brass.mid",
-                "tracks": 2,
-                "notes_count": 71
-              },
-              {
-                "stem": "synth",
-                "audio_id": "fd4de3cd-240a-4c8a-811b-3cef9f5541fd",
-                "path": "X:/Projects/GameMusic/Pocket-Fort-Patrol/midi/pocket-fort-patrol-take1-synth.mid",
-                "tracks": 1,
-                "notes_count": 1493
-              }
-            ]
-          },
-          {
-            "take": 2,
-            "clip_id": "9ec1a551-3a7c-4be9-8d13-fb9e0e8c9f91",
-            "url": "https://suno.com/song/9ec1a551-3a7c-4be9-8d13-fb9e0e8c9f91",
-            "liked": false,
-            "duration_s": 59.68,
-            "bpm_detected": 140,
-            "key_detected": "Db minor",
-            "time_signature": 4,
-            "bars_detected": 35,
-            "sections_count": 6,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 13.24,
-                "label": "A"
-              },
-              {
-                "start_s": 13.24,
-                "end_s": 23.4,
-                "label": "B"
-              },
-              {
-                "start_s": 23.4,
-                "end_s": 26.96,
-                "label": "C"
-              },
-              {
-                "start_s": 26.96,
-                "end_s": 37.72,
-                "label": "D"
-              },
-              {
-                "start_s": 37.72,
-                "end_s": 55.4,
-                "label": "C"
-              },
-              {
-                "start_s": 55.4,
-                "end_s": 59.68,
-                "label": "D"
-              }
-            ],
-            "labels": {
-              "content:music": 0.814
-            },
-            "terms": [
-              "instrumental",
-              "no voice",
-              "bass instrument",
-              "electronic"
-            ],
-            "recommended_loop_start_bar": 3,
-            "recommended_loop_start_s": 3.427,
-            "recommended_loop_end_s": 58.278,
-            "quality_score": 4.7
-          }
-        ]
+        "url": "X:/Projects/GameMusic/Pocket Fort Patrol - main theme.zip",
+        "clip_id": "pocket-fort-patrol-main-theme",
+        "model": "Suno Premier Stem Split (32-bit float 48kHz)",
+        "generated_at": "2026-12-10T22:32:05Z"
       },
       "files": [
         {
-          "path": "X:/Projects/GameMusic/Pocket-Fort-Patrol/midi/pocket-fort-patrol-take1-keyboard.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-01.wav",
+          "kind": "Keyboards (SW_Music_Keyboards_v001)",
+          "sha256": "057e8e30609995537bd69af23a5fa6932f285c422752b8a18fa3c9c1eea8e525"
         },
         {
-          "path": "X:/Projects/GameMusic/Pocket-Fort-Patrol/midi/pocket-fort-patrol-take1-bass.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-02.wav",
+          "kind": "Synth (SW_Music_Synth_v001)",
+          "sha256": "4ae6448aa167e96b74ba76e4adc7641a9442ffab309e0e1b69782ab62692c596"
         },
         {
-          "path": "X:/Projects/GameMusic/Pocket-Fort-Patrol/midi/pocket-fort-patrol-take1-percussion.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-03.wav",
+          "kind": "Bass (SW_Music_Bass_v001)",
+          "sha256": "5f07480dd91b2fb04985c3fb64e552bae557032787de482bd4d30b3d76863a1d"
         },
         {
-          "path": "X:/Projects/GameMusic/Pocket-Fort-Patrol/midi/pocket-fort-patrol-take1-drums.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Pocket-Fort-Patrol/midi/pocket-fort-patrol-take1-brass.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Pocket-Fort-Patrol/midi/pocket-fort-patrol-take1-synth.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-04.wav",
+          "kind": "Drums (SW_Music_Drums_v001)",
+          "sha256": "427d13ec2f354a5439ea98568f279f496bf6a9a04135f85093f13cdfabcaebf0"
         }
       ],
-      "notes": "Generated 2 takes via Suno MCP (v6) & analyzed via 0-credit audio-analysis:\n- Take 1 (38fd1b7b-eebe-4896-b8b8-e88f63083d6c): https://suno.com/song/38fd1b7b-eebe-4896-b8b8-e88f63083d6c — 60.12s, detected 143.1 BPM, E minor, 36 bars, 6 sections, loop bars 4..36 (5.024s–58.692s), score=8.335\n- Take 2 (9ec1a551-3a7c-4be9-8d13-fb9e0e8c9f91): https://suno.com/song/9ec1a551-3a7c-4be9-8d13-fb9e0e8c9f91 — 59.68s, detected 140 BPM, Db minor, 35 bars, 6 sections, loop bars 3..35 (3.427s–58.278s), score=4.7\nSelected for stem split: Take 1 (38fd1b7b-eebe-4896-b8b8-e88f63083d6c) | 12-stem Auto Split group: stemgrp_deee0c1d-3d78-46ce-bce9-12eeb87237ad (complete)."
+      "notes": "Exported 8-bar loop (bars 25-33, 42.86s-56.57s, 13.71s, 658286 frames @ 48kHz 24-bit) via SonicAlchemist export-adaptive.exe with 0.85s fade-in/fade-out clip envelopes (seam_step <= 0.000001). Integrated into /Game/Audio/Music/SW_Music_*_v001 with 4 states (Explore, Tension, Combat, Boss)."
     },
     {
       "track_id": "pocket-fort-patrol-B",
@@ -489,5 +266,6 @@
   "scope": "catalog",
   "recommended_archetype": "arcade",
   "recommended_setting": "living-room bottle-cap trap defense",
-  "recommendation_reason": "Cardboard fort defense with bottle caps and toy traps fits upbeat arcade-electronic cues."
+  "recommendation_reason": "Cardboard fort defense with bottle caps and toy traps fits upbeat arcade-electronic cues.",
+  "sonic_alchemist_project": "pocket-fort-patrol-adaptive"
 }

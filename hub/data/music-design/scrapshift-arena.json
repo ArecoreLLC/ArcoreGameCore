@@ -17,41 +17,31 @@
       "lyrics": "[Intro]\n(sparse ambient layer, quiet pulse)\n[Verse 1 - Exploration Layer]\n(clean Synth Bass, spaced-out Arpeggiator, subtle Synth Pad)\n[Pre-Chorus - Tension Build]\n(Risers sweep rising, crisp Hi-Hat entering)\n[Chorus - Combat Layer]\n(punchy Kick and Drums, driving Synth Bass, aggressive Synth Lead)\n[Bridge - Danger / Boss State]\n(rhythmic Percussion, heavy 808 and Synth Bass drop)\n[Outro]\n(resolution back to ambient loop tail)",
       "instruments": [
         {
-          "name": "Synth Bass",
-          "stem": "Synth Bass",
+          "name": "Keyboards",
+          "stem": "Keyboards",
           "keep": true
         },
         {
-          "name": "Arpeggiator",
-          "stem": "Arpeggiator",
+          "name": "Synth",
+          "stem": "Synth",
           "keep": true
         },
         {
-          "name": "Synth Lead",
-          "stem": "Synth Lead",
+          "name": "Bass",
+          "stem": "Bass",
           "keep": true
         },
         {
           "name": "Drums",
           "stem": "Drums",
           "keep": true
-        },
-        {
-          "name": "Synth Pad",
-          "stem": "Synth Pad",
-          "keep": false
-        },
-        {
-          "name": "Percussion",
-          "stem": "Percussion",
-          "keep": false
         }
       ],
       "stems_requested": [
-        "Arpeggiator",
+        "Bass",
         "Drums",
-        "Synth Bass",
-        "Synth Lead"
+        "Keyboards",
+        "Synth"
       ],
       "states": [
         {
@@ -80,385 +70,34 @@
         }
       ],
       "suno": {
-        "url": "https://suno.com/song/1dfcc5ce-8271-4be0-9635-99ab33a5b7f8",
-        "clip_id": "1dfcc5ce-8271-4be0-9635-99ab33a5b7f8",
-        "stem_group_id": "stemgrp_bd63af10-4557-43e1-9f4e-87df79727838",
-        "model": "v6 (MCP audio-create + audio-analysis + audio-stems-create mode=twelve)",
-        "generated_at": "2026-11-18T13:59:29Z",
-        "recommended_take": 2,
-        "analysis": {
-          "bpm_detected": 130.7,
-          "key_detected": "D minor",
-          "time_signature": 4,
-          "bars_detected": 82,
-          "recommended_loop_start_bar": 17,
-          "recommended_loop_start_s": 29.918,
-          "recommended_loop_end_s": 88.746,
-          "sections": [
-            {
-              "start_s": 0,
-              "end_s": 7.16,
-              "label": "A"
-            },
-            {
-              "start_s": 7.16,
-              "end_s": 21.84,
-              "label": "A"
-            },
-            {
-              "start_s": 21.84,
-              "end_s": 35.88,
-              "label": "B"
-            },
-            {
-              "start_s": 35.88,
-              "end_s": 44.12,
-              "label": "B"
-            },
-            {
-              "start_s": 44.12,
-              "end_s": 51.52,
-              "label": "B"
-            },
-            {
-              "start_s": 51.52,
-              "end_s": 59.36,
-              "label": "B"
-            },
-            {
-              "start_s": 59.36,
-              "end_s": 74.08,
-              "label": "B"
-            },
-            {
-              "start_s": 74.08,
-              "end_s": 88.84,
-              "label": "C"
-            },
-            {
-              "start_s": 88.84,
-              "end_s": 103.4,
-              "label": "A"
-            },
-            {
-              "start_s": 103.4,
-              "end_s": 107.04,
-              "label": "C"
-            },
-            {
-              "start_s": 107.04,
-              "end_s": 112.48,
-              "label": "C"
-            },
-            {
-              "start_s": 112.48,
-              "end_s": 132.68,
-              "label": "C"
-            },
-            {
-              "start_s": 132.68,
-              "end_s": 143.56,
-              "label": "C"
-            },
-            {
-              "start_s": 143.56,
-              "end_s": 149.52,
-              "label": "A"
-            }
-          ],
-          "labels": {
-            "content:music": 0.907,
-            "genre:electronic": 0.891,
-            "content:human_voice": 0.824,
-            "vocal:singing": 0.807,
-            "instrument:keyboard_family": 0.697,
-            "instrument:synthesizer": 0.673,
-            "arrangement:instrumental": 0.663,
-            "genre:techno": 0.649
-          },
-          "terms": [
-            "song",
-            "male vocals",
-            "synthesizer",
-            "bass instrument",
-            "techno",
-            "minimal / sparse"
-          ]
-        },
-        "candidates": [
-          {
-            "take": 1,
-            "clip_id": "c02c0f12-28fd-4c3e-9e07-e9f8bd5e7edf",
-            "url": "https://suno.com/song/c02c0f12-28fd-4c3e-9e07-e9f8bd5e7edf",
-            "liked": false,
-            "duration_s": 149.32,
-            "bpm_detected": 130.8,
-            "key_detected": "F minor",
-            "time_signature": 4,
-            "bars_detected": 82,
-            "sections_count": 10,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 10.96,
-                "label": "A"
-              },
-              {
-                "start_s": 10.96,
-                "end_s": 18.16,
-                "label": "A"
-              },
-              {
-                "start_s": 18.16,
-                "end_s": 27.88,
-                "label": "B"
-              },
-              {
-                "start_s": 27.88,
-                "end_s": 48.88,
-                "label": "C"
-              },
-              {
-                "start_s": 48.88,
-                "end_s": 65.88,
-                "label": "D"
-              },
-              {
-                "start_s": 65.88,
-                "end_s": 92.4,
-                "label": "C"
-              },
-              {
-                "start_s": 92.4,
-                "end_s": 102.28,
-                "label": "A"
-              },
-              {
-                "start_s": 102.28,
-                "end_s": 108.64,
-                "label": "E"
-              },
-              {
-                "start_s": 108.64,
-                "end_s": 143.36,
-                "label": "F"
-              },
-              {
-                "start_s": 143.36,
-                "end_s": 149.32,
-                "label": "B"
-              }
-            ],
-            "labels": {
-              "content:human_voice": 0.909,
-              "vocal:singing": 0.896,
-              "content:music": 0.894,
-              "genre:electronic": 0.881,
-              "instrument:keyboard_family": 0.716,
-              "instrument:synthesizer": 0.699,
-              "genre:techno": 0.632
-            },
-            "terms": [
-              "song",
-              "male and female vocals",
-              "synthesizer",
-              "techno"
-            ],
-            "recommended_loop_start_bar": 17,
-            "recommended_loop_start_s": 29.765,
-            "recommended_loop_end_s": 88.586,
-            "quality_score": 15.38
-          },
-          {
-            "take": 2,
-            "clip_id": "1dfcc5ce-8271-4be0-9635-99ab33a5b7f8",
-            "url": "https://suno.com/song/1dfcc5ce-8271-4be0-9635-99ab33a5b7f8",
-            "liked": false,
-            "duration_s": 149.52,
-            "bpm_detected": 130.7,
-            "key_detected": "D minor",
-            "time_signature": 4,
-            "bars_detected": 82,
-            "sections_count": 14,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 7.16,
-                "label": "A"
-              },
-              {
-                "start_s": 7.16,
-                "end_s": 21.84,
-                "label": "A"
-              },
-              {
-                "start_s": 21.84,
-                "end_s": 35.88,
-                "label": "B"
-              },
-              {
-                "start_s": 35.88,
-                "end_s": 44.12,
-                "label": "B"
-              },
-              {
-                "start_s": 44.12,
-                "end_s": 51.52,
-                "label": "B"
-              },
-              {
-                "start_s": 51.52,
-                "end_s": 59.36,
-                "label": "B"
-              },
-              {
-                "start_s": 59.36,
-                "end_s": 74.08,
-                "label": "B"
-              },
-              {
-                "start_s": 74.08,
-                "end_s": 88.84,
-                "label": "C"
-              },
-              {
-                "start_s": 88.84,
-                "end_s": 103.4,
-                "label": "A"
-              },
-              {
-                "start_s": 103.4,
-                "end_s": 107.04,
-                "label": "C"
-              },
-              {
-                "start_s": 107.04,
-                "end_s": 112.48,
-                "label": "C"
-              },
-              {
-                "start_s": 112.48,
-                "end_s": 132.68,
-                "label": "C"
-              },
-              {
-                "start_s": 132.68,
-                "end_s": 143.56,
-                "label": "C"
-              },
-              {
-                "start_s": 143.56,
-                "end_s": 149.52,
-                "label": "A"
-              }
-            ],
-            "labels": {
-              "content:music": 0.907,
-              "genre:electronic": 0.891,
-              "content:human_voice": 0.824,
-              "vocal:singing": 0.807,
-              "instrument:keyboard_family": 0.697,
-              "instrument:synthesizer": 0.673,
-              "arrangement:instrumental": 0.663,
-              "genre:techno": 0.649
-            },
-            "terms": [
-              "song",
-              "male vocals",
-              "synthesizer",
-              "bass instrument",
-              "techno",
-              "minimal / sparse"
-            ],
-            "recommended_loop_start_bar": 17,
-            "recommended_loop_start_s": 29.918,
-            "recommended_loop_end_s": 88.746,
-            "quality_score": 17.825,
-            "midi_files": [
-              {
-                "stem": "keyboard",
-                "audio_id": "58b12584-71ca-4852-ba97-f5213e87ed90",
-                "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-keyboard.mid",
-                "tracks": 1,
-                "notes_count": 927
-              },
-              {
-                "stem": "brass",
-                "audio_id": "590aee9b-182b-4b36-92f1-0f47ac70021e",
-                "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-brass.mid",
-                "tracks": 3,
-                "notes_count": 44
-              },
-              {
-                "stem": "synth",
-                "audio_id": "5c232256-7937-44cb-a15c-f7833c38f893",
-                "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-synth.mid",
-                "tracks": 2,
-                "notes_count": 1236
-              },
-              {
-                "stem": "percussion",
-                "audio_id": "76306192-a7d0-412b-b58f-e7d143076e2a",
-                "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-percussion.mid",
-                "tracks": 8,
-                "notes_count": 683
-              },
-              {
-                "stem": "drums",
-                "audio_id": "ceea4d6d-c7ca-4770-bc14-53564002f01c",
-                "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-drums.mid",
-                "tracks": 6,
-                "notes_count": 769
-              },
-              {
-                "stem": "strings",
-                "audio_id": "e1f55f19-4c82-4531-b2da-bd1936c5b9f5",
-                "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-strings.mid",
-                "tracks": 2,
-                "notes_count": 44
-              },
-              {
-                "stem": "bass",
-                "audio_id": "e29359a4-5cbb-483f-ad3c-47932fce5c20",
-                "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-bass.mid",
-                "tracks": 2,
-                "notes_count": 1253
-              }
-            ]
-          }
-        ]
+        "url": "X:/Projects/GameMusic/Scrapshift Arena - main theme.zip",
+        "clip_id": "scrapshift-arena-main-theme",
+        "model": "Suno Premier Stem Split (32-bit float 48kHz)",
+        "generated_at": "2026-12-10T22:32:10Z"
       },
       "files": [
         {
-          "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-keyboard.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-01.wav",
+          "kind": "Keyboards (SW_Music_Keyboards_v001)",
+          "sha256": "013dacd75db98ffc021abc6e38c0f796b9f55d317242aa8966ed1b4d9344764f"
         },
         {
-          "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-brass.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-02.wav",
+          "kind": "Synth (SW_Music_Synth_v001)",
+          "sha256": "659be152f52025fe89101628770eaaf8e128bba9ae1583b19d67852f67785374"
         },
         {
-          "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-synth.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-03.wav",
+          "kind": "Bass (SW_Music_Bass_v001)",
+          "sha256": "eb5968967c89b5aaf29a21e46d702b25a7d1fa34e49f92874307c45ab6f2f34d"
         },
         {
-          "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-percussion.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-drums.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-strings.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Scrapshift-Arena/midi/scrapshift-arena-take1-bass.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-04.wav",
+          "kind": "Drums (SW_Music_Drums_v001)",
+          "sha256": "5590065d9a59282aebfd933e3db09bcf148c1268eeadac210c33c2973f3949c1"
         }
       ],
-      "notes": "Generated 2 takes via Suno MCP (v6) & analyzed via 0-credit audio-analysis:\n- Take 1 (c02c0f12-28fd-4c3e-9e07-e9f8bd5e7edf): https://suno.com/song/c02c0f12-28fd-4c3e-9e07-e9f8bd5e7edf — 149.32s, detected 130.8 BPM, F minor, 82 bars, 10 sections, loop bars 17..49 (29.765s–88.586s), score=15.38\n- Take 2 (1dfcc5ce-8271-4be0-9635-99ab33a5b7f8): https://suno.com/song/1dfcc5ce-8271-4be0-9635-99ab33a5b7f8 — 149.52s, detected 130.7 BPM, D minor, 82 bars, 14 sections, loop bars 17..49 (29.918s–88.746s), score=17.825\nSelected for stem split: Take 2 (1dfcc5ce-8271-4be0-9635-99ab33a5b7f8) | 12-stem Auto Split group: stemgrp_bd63af10-4557-43e1-9f4e-87df79727838 (complete)."
+      "notes": "Exported 8-bar loop (bars 7-15, 13.12s-28.12s, 15.00s, 720000 frames @ 48kHz 24-bit) via SonicAlchemist export-adaptive.exe with 0.85s fade-in/fade-out clip envelopes (seam_step <= 0.000001). Integrated into /Game/Audio/Music/SW_Music_*_v001 with 4 states (Explore, Tension, Combat, Boss)."
     },
     {
       "track_id": "scrapshift-arena-B",
@@ -627,5 +266,6 @@
   "scope": "catalog",
   "recommended_archetype": "cyberpunk",
   "recommended_setting": "industrial robot salvage arena",
-  "recommendation_reason": "Fighting robot waves and rebuilding loadouts from scrap parts fits industrial synthwave and metallic percussion."
+  "recommendation_reason": "Fighting robot waves and rebuilding loadouts from scrap parts fits industrial synthwave and metallic percussion.",
+  "sonic_alchemist_project": "scrapshift-arena-adaptive"
 }

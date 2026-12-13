@@ -22,31 +22,26 @@
           "keep": true
         },
         {
-          "name": "Drone",
-          "stem": "Drone",
+          "name": "Keyboards",
+          "stem": "Keyboards",
           "keep": true
         },
         {
-          "name": "Piano",
-          "stem": "Piano",
+          "name": "Synth",
+          "stem": "Synth",
           "keep": true
         },
         {
-          "name": "Percussion",
-          "stem": "Percussion",
+          "name": "Bass",
+          "stem": "Bass",
           "keep": true
-        },
-        {
-          "name": "Cello",
-          "stem": "Cello",
-          "keep": false
         }
       ],
       "stems_requested": [
-        "Drone",
-        "Percussion",
-        "Piano",
-        "Strings"
+        "Bass",
+        "Keyboards",
+        "Strings",
+        "Synth"
       ],
       "states": [
         {
@@ -75,353 +70,34 @@
         }
       ],
       "suno": {
-        "url": "https://suno.com/song/24a6876d-bd4b-481f-8009-d16d149b01c4",
-        "clip_id": "24a6876d-bd4b-481f-8009-d16d149b01c4",
-        "stem_group_id": "stemgrp_cf8a07dc-b9b2-435f-82f7-c8f95e116573",
-        "model": "v6 (MCP audio-create + audio-analysis + audio-stems-create mode=twelve)",
-        "generated_at": "2026-11-18T13:56:19Z",
-        "recommended_take": 2,
-        "analysis": {
-          "bpm_detected": 79.5,
-          "key_detected": "C minor",
-          "time_signature": 4,
-          "bars_detected": 47,
-          "recommended_loop_start_bar": 10,
-          "recommended_loop_start_s": 28.605,
-          "recommended_loop_end_s": 124.613,
-          "sections": [
-            {
-              "start_s": 0,
-              "end_s": 16.56,
-              "label": "A"
-            },
-            {
-              "start_s": 16.56,
-              "end_s": 23.44,
-              "label": "A"
-            },
-            {
-              "start_s": 23.44,
-              "end_s": 52.52,
-              "label": "B"
-            },
-            {
-              "start_s": 52.52,
-              "end_s": 64.4,
-              "label": "C"
-            },
-            {
-              "start_s": 64.4,
-              "end_s": 73.92,
-              "label": "C"
-            },
-            {
-              "start_s": 73.92,
-              "end_s": 91.32,
-              "label": "A"
-            },
-            {
-              "start_s": 91.32,
-              "end_s": 102.84,
-              "label": "B"
-            },
-            {
-              "start_s": 102.84,
-              "end_s": 127.84,
-              "label": "C"
-            },
-            {
-              "start_s": 127.84,
-              "end_s": 142.96,
-              "label": "A"
-            }
-          ],
-          "labels": {
-            "arrangement:instrumental": 0.966,
-            "content:music": 0.95,
-            "instrument:keyboard_family": 0.828,
-            "instrument:piano": 0.792,
-            "genre:ambient": 0.667
-          },
-          "terms": [
-            "instrumental",
-            "no voice",
-            "piano",
-            "ambient",
-            "orchestral"
-          ]
-        },
-        "candidates": [
-          {
-            "take": 1,
-            "clip_id": "adbde960-c222-49da-bbf3-293c6288b7b4",
-            "url": "https://suno.com/song/adbde960-c222-49da-bbf3-293c6288b7b4",
-            "liked": false,
-            "duration_s": 133.6,
-            "bpm_detected": 79.7,
-            "key_detected": "C minor",
-            "time_signature": 4,
-            "bars_detected": 41,
-            "sections_count": 11,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 13.84,
-                "label": "A"
-              },
-              {
-                "start_s": 13.84,
-                "end_s": 27.12,
-                "label": "A"
-              },
-              {
-                "start_s": 27.12,
-                "end_s": 39.04,
-                "label": "B"
-              },
-              {
-                "start_s": 39.04,
-                "end_s": 51.4,
-                "label": "B"
-              },
-              {
-                "start_s": 51.4,
-                "end_s": 66.36,
-                "label": "B"
-              },
-              {
-                "start_s": 66.36,
-                "end_s": 78.44,
-                "label": "C"
-              },
-              {
-                "start_s": 78.44,
-                "end_s": 90.6,
-                "label": "B"
-              },
-              {
-                "start_s": 90.6,
-                "end_s": 96.4,
-                "label": "C"
-              },
-              {
-                "start_s": 96.4,
-                "end_s": 117,
-                "label": "C"
-              },
-              {
-                "start_s": 117,
-                "end_s": 123.64,
-                "label": "A"
-              },
-              {
-                "start_s": 123.64,
-                "end_s": 133.6,
-                "label": "C"
-              }
-            ],
-            "labels": {
-              "arrangement:instrumental": 0.978,
-              "content:music": 0.955,
-              "instrument:keyboard_family": 0.861,
-              "instrument:piano": 0.835,
-              "genre:ambient": 0.7
-            },
-            "terms": [
-              "solo instrument",
-              "no voice",
-              "piano",
-              "ambient",
-              "orchestral"
-            ],
-            "recommended_loop_start_bar": 9,
-            "recommended_loop_start_s": 21.224,
-            "recommended_loop_end_s": 120.714,
-            "quality_score": 20.035
-          },
-          {
-            "take": 2,
-            "clip_id": "24a6876d-bd4b-481f-8009-d16d149b01c4",
-            "url": "https://suno.com/song/24a6876d-bd4b-481f-8009-d16d149b01c4",
-            "liked": false,
-            "duration_s": 142.96,
-            "bpm_detected": 79.5,
-            "key_detected": "C minor",
-            "time_signature": 4,
-            "bars_detected": 47,
-            "sections_count": 9,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 16.56,
-                "label": "A"
-              },
-              {
-                "start_s": 16.56,
-                "end_s": 23.44,
-                "label": "A"
-              },
-              {
-                "start_s": 23.44,
-                "end_s": 52.52,
-                "label": "B"
-              },
-              {
-                "start_s": 52.52,
-                "end_s": 64.4,
-                "label": "C"
-              },
-              {
-                "start_s": 64.4,
-                "end_s": 73.92,
-                "label": "C"
-              },
-              {
-                "start_s": 73.92,
-                "end_s": 91.32,
-                "label": "A"
-              },
-              {
-                "start_s": 91.32,
-                "end_s": 102.84,
-                "label": "B"
-              },
-              {
-                "start_s": 102.84,
-                "end_s": 127.84,
-                "label": "C"
-              },
-              {
-                "start_s": 127.84,
-                "end_s": 142.96,
-                "label": "A"
-              }
-            ],
-            "labels": {
-              "arrangement:instrumental": 0.966,
-              "content:music": 0.95,
-              "instrument:keyboard_family": 0.828,
-              "instrument:piano": 0.792,
-              "genre:ambient": 0.667
-            },
-            "terms": [
-              "instrumental",
-              "no voice",
-              "piano",
-              "ambient",
-              "orchestral"
-            ],
-            "recommended_loop_start_bar": 10,
-            "recommended_loop_start_s": 28.605,
-            "recommended_loop_end_s": 124.613,
-            "quality_score": 20.085,
-            "midi_files": [
-              {
-                "stem": "keyboard",
-                "audio_id": "0e40a9d7-2fbc-4c72-9c98-6c564ed12a5a",
-                "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-keyboard.mid",
-                "tracks": 2,
-                "notes_count": 534
-              },
-              {
-                "stem": "guitar",
-                "audio_id": "328d496b-b6e7-45fb-be43-ccf73f848bd5",
-                "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-guitar.mid",
-                "tracks": 5,
-                "notes_count": 127
-              },
-              {
-                "stem": "synth",
-                "audio_id": "3999010b-f9b0-4d7f-b553-d820b0b4f663",
-                "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-synth.mid",
-                "tracks": 4,
-                "notes_count": 713
-              },
-              {
-                "stem": "bass",
-                "audio_id": "6e647af7-ede9-49ff-ade2-fbd2bec988e4",
-                "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-bass.mid",
-                "tracks": 5,
-                "notes_count": 179
-              },
-              {
-                "stem": "drums",
-                "audio_id": "71a205a4-9682-4298-b941-8c95f9a84d05",
-                "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-drums.mid",
-                "tracks": 3,
-                "notes_count": 5
-              },
-              {
-                "stem": "woodwinds",
-                "audio_id": "7291a2dd-917e-4550-ae6a-efee7afa6393",
-                "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-woodwinds.mid",
-                "tracks": 2,
-                "notes_count": 80
-              },
-              {
-                "stem": "percussion",
-                "audio_id": "77c42d66-8ead-4b4f-b4a6-e1f5afe92da5",
-                "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-percussion.mid",
-                "tracks": 7,
-                "notes_count": 87
-              },
-              {
-                "stem": "brass",
-                "audio_id": "d0f01896-129c-4315-9a6c-781b694c7bd5",
-                "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-brass.mid",
-                "tracks": 3,
-                "notes_count": 139
-              },
-              {
-                "stem": "strings",
-                "audio_id": "ee9bc554-3c52-47ce-9536-5f9ccf601fa0",
-                "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-strings.mid",
-                "tracks": 5,
-                "notes_count": 487
-              }
-            ]
-          }
-        ]
+        "url": "X:/Projects/GameMusic/Haunt and Haul - main theme.zip",
+        "clip_id": "haunt-and-haul-main-theme",
+        "model": "Suno Premier Stem Split (32-bit float 48kHz)",
+        "generated_at": "2026-12-10T22:31:36Z"
       },
       "files": [
         {
-          "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-keyboard.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-01.wav",
+          "kind": "Strings (SW_Music_Strings_v001)",
+          "sha256": "831852f3dcb616fad384908b97f859c69ccdc5d37b9a4d4b1c65cf79cccf918c"
         },
         {
-          "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-guitar.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-02.wav",
+          "kind": "Keyboards (SW_Music_Keyboards_v001)",
+          "sha256": "a41206581f3ae2c7259a978ed8192a79c52ee5ddbda0b98e40cf68d3adfe0c1b"
         },
         {
-          "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-synth.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-03.wav",
+          "kind": "Synth (SW_Music_Synth_v001)",
+          "sha256": "176a5af45a67c6cece2e9f3fc24723900bbf9b3223b1b8bca1b4a36beb6a3daf"
         },
         {
-          "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-bass.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-drums.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-woodwinds.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-percussion.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-brass.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Haunt-and-Haul/midi/haunt-and-haul-take1-strings.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-04.wav",
+          "kind": "Bass (SW_Music_Bass_v001)",
+          "sha256": "87050f83e8a2ce93dbe0cc5061dfb9714df0988c0626a55a724652710f3bdbc7"
         }
       ],
-      "notes": "Generated 2 takes via Suno MCP (v6) & analyzed via 0-credit audio-analysis:\n- Take 1 (adbde960-c222-49da-bbf3-293c6288b7b4): https://suno.com/song/adbde960-c222-49da-bbf3-293c6288b7b4 — 133.6s, detected 79.7 BPM, C minor, 41 bars, 11 sections, loop bars 9..41 (21.224s–120.714s), score=20.035\n- Take 2 (24a6876d-bd4b-481f-8009-d16d149b01c4): https://suno.com/song/24a6876d-bd4b-481f-8009-d16d149b01c4 — 142.96s, detected 79.5 BPM, C minor, 47 bars, 9 sections, loop bars 10..42 (28.605s–124.613s), score=20.085\nSelected for stem split: Take 2 (24a6876d-bd4b-481f-8009-d16d149b01c4) | 12-stem Auto Split group: stemgrp_cf8a07dc-b9b2-435f-82f7-c8f95e116573 (complete)."
+      "notes": "Exported 8-bar loop (bars 17-25, 51.00s-75.00s, 24.00s, 1152000 frames @ 48kHz 24-bit) via SonicAlchemist export-adaptive.exe with 0.85s fade-in/fade-out clip envelopes (seam_step <= 0.000003). Integrated into /Game/Audio/Music/SW_Music_*_v001 with 4 states (Explore, Tension, Combat, Boss)."
     },
     {
       "track_id": "haunt-and-haul-B",
@@ -590,5 +266,6 @@
   "scope": "catalog",
   "recommended_archetype": "horror",
   "recommended_setting": "creepy nocturnal museum heist",
-  "recommendation_reason": "Ghosts disguising as museum props while guards scan fits sneaky detuned piano and suspenseful strings."
+  "recommendation_reason": "Ghosts disguising as museum props while guards scan fits sneaky detuned piano and suspenseful strings.",
+  "sonic_alchemist_project": "haunt-and-haul-adaptive"
 }

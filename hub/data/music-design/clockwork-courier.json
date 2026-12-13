@@ -10,50 +10,45 @@
   "recommendation_reason": "Delivering fragile cargo on a rough-terrain buggy course fits driving rock bass and drums.",
   "archetype": "action-rock",
   "setting": "rough-terrain buggy circuit",
-  "sonic_alchemist_project": "",
+  "sonic_alchemist_project": "clockwork-courier-adaptive",
   "soundcore_project": "",
   "modelforge_project": "",
   "tracks": [
     {
       "track_id": "clockwork-courier-A",
       "title": "Clockwork Courier - main theme",
-      "status": "generated",
+      "status": "stems_split",
       "vocals": "none",
       "bpm": 150,
       "style_prompt": "Driving instrumental rock action score, aggressive and adrenaline-fueled, rough-terrain buggy circuit atmosphere, Rhythm Electric Guitar, Lead Guitar, Bass Guitar, Drums, Synth Pad, 150 BPM, memorable repeating melodic motif, instrumental, no vocals, dynamic game soundtrack score, seamless looping structure",
       "lyrics": "[Intro]\n(sparse ambient layer, quiet pulse)\n[Verse 1 - Exploration Layer]\n(clean Rhythm Electric Guitar, Synth Pad, light Hi-Hat)\n[Pre-Chorus - Tension Build]\n(palm-muted Rhythm Electric Guitar riff, Snare roll)\n[Chorus - Combat Layer]\n(full Rhythm Electric Guitar, heavy Drums, driving Bass Guitar)\n[Bridge - Danger / Boss State]\n(double-time Drums, harmonized Lead Guitar stabs)\n[Outro]\n(resolution back to ambient loop tail)",
       "instruments": [
         {
-          "name": "Rhythm Electric Guitar",
-          "stem": "Rhythm Electric Guitar",
+          "name": "Guitar",
+          "stem": "Guitar",
           "keep": true
         },
         {
-          "name": "Lead Guitar",
-          "stem": "Lead Guitar",
+          "name": "Synth",
+          "stem": "Synth",
           "keep": true
         },
         {
-          "name": "Bass Guitar",
-          "stem": "Bass Guitar",
+          "name": "Bass",
+          "stem": "Bass",
           "keep": true
         },
         {
           "name": "Drums",
           "stem": "Drums",
           "keep": true
-        },
-        {
-          "name": "Synth Pad",
-          "stem": "Synth Pad",
-          "keep": false
         }
       ],
       "stems_requested": [
-        "Bass Guitar",
+        "Bass",
         "Drums",
-        "Lead Guitar",
-        "Rhythm Electric Guitar"
+        "Guitar",
+        "Synth"
       ],
       "states": [
         {
@@ -82,287 +77,34 @@
         }
       ],
       "suno": {
-        "url": "https://suno.com/song/b86e7145-2dba-4f9c-b41b-49796c94660f",
-        "clip_id": "b86e7145-2dba-4f9c-b41b-49796c94660f",
-        "stem_group_id": "",
-        "model": "v6 (MCP audio-create + audio-analysis)",
-        "generated_at": "2026-11-18T15:31:41Z",
-        "recommended_take": 2,
-        "analysis": {
-          "bpm_detected": 150,
-          "key_detected": "E minor",
-          "time_signature": 4,
-          "bars_detected": 87,
-          "recommended_loop_start_bar": 18,
-          "recommended_loop_start_s": 27.306,
-          "recommended_loop_end_s": 78.504,
-          "sections": [
-            {
-              "start_s": 0,
-              "end_s": 6.16,
-              "label": "A"
-            },
-            {
-              "start_s": 6.16,
-              "end_s": 16.24,
-              "label": "A"
-            },
-            {
-              "start_s": 16.24,
-              "end_s": 22.48,
-              "label": "A"
-            },
-            {
-              "start_s": 22.48,
-              "end_s": 42.36,
-              "label": "B"
-            },
-            {
-              "start_s": 42.36,
-              "end_s": 53.68,
-              "label": "B"
-            },
-            {
-              "start_s": 53.68,
-              "end_s": 65.72,
-              "label": "B"
-            },
-            {
-              "start_s": 65.72,
-              "end_s": 73.68,
-              "label": "B"
-            },
-            {
-              "start_s": 73.68,
-              "end_s": 93.36,
-              "label": "B"
-            },
-            {
-              "start_s": 93.36,
-              "end_s": 108.24,
-              "label": "C"
-            },
-            {
-              "start_s": 108.24,
-              "end_s": 121.84,
-              "label": "D"
-            },
-            {
-              "start_s": 121.84,
-              "end_s": 127.24,
-              "label": "D"
-            },
-            {
-              "start_s": 127.24,
-              "end_s": 136.08,
-              "label": "D"
-            },
-            {
-              "start_s": 136.08,
-              "end_s": 138.8,
-              "label": "A"
-            }
-          ],
-          "labels": {
-            "content:music": 0.923,
-            "genre:metal": 0.833,
-            "arrangement:instrumental": 0.719,
-            "instrument:plucked_string_family": 0.697,
-            "instrument:guitar": 0.668,
-            "genre:techno": 0.508
-          },
-          "terms": [
-            "song",
-            "male vocals",
-            "guitar",
-            "metal",
-            "techno"
-          ]
-        },
-        "candidates": [
-          {
-            "take": 1,
-            "clip_id": "3167b6a2-38ee-4fd3-a7de-bd751bcf6b96",
-            "url": "https://suno.com/song/3167b6a2-38ee-4fd3-a7de-bd751bcf6b96",
-            "liked": false,
-            "duration_s": 139.72,
-            "bpm_detected": 149.5,
-            "key_detected": "E minor",
-            "time_signature": 4,
-            "bars_detected": 87,
-            "sections_count": 10,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 9.12,
-                "label": "A"
-              },
-              {
-                "start_s": 9.12,
-                "end_s": 16.16,
-                "label": "A"
-              },
-              {
-                "start_s": 16.16,
-                "end_s": 37.12,
-                "label": "A"
-              },
-              {
-                "start_s": 37.12,
-                "end_s": 45.2,
-                "label": "A"
-              },
-              {
-                "start_s": 45.2,
-                "end_s": 58.04,
-                "label": "A"
-              },
-              {
-                "start_s": 58.04,
-                "end_s": 74.16,
-                "label": "A"
-              },
-              {
-                "start_s": 74.16,
-                "end_s": 86.16,
-                "label": "B"
-              },
-              {
-                "start_s": 86.16,
-                "end_s": 113.96,
-                "label": "B"
-              },
-              {
-                "start_s": 113.96,
-                "end_s": 133.64,
-                "label": "B"
-              },
-              {
-                "start_s": 133.64,
-                "end_s": 139.72,
-                "label": "B"
-              }
-            ],
-            "labels": {
-              "content:music": 0.883,
-              "content:human_voice": 0.744,
-              "vocal:singing": 0.721,
-              "instrument:plucked_string_family": 0.667,
-              "instrument:guitar": 0.637
-            },
-            "terms": [
-              "song",
-              "male and female vocals",
-              "guitar",
-              "metal"
-            ],
-            "recommended_loop_start_bar": 18,
-            "recommended_loop_start_s": 27.469,
-            "recommended_loop_end_s": 78.984,
-            "quality_score": 15.725
-          },
-          {
-            "take": 2,
-            "clip_id": "b86e7145-2dba-4f9c-b41b-49796c94660f",
-            "url": "https://suno.com/song/b86e7145-2dba-4f9c-b41b-49796c94660f",
-            "liked": false,
-            "duration_s": 138.8,
-            "bpm_detected": 150,
-            "key_detected": "E minor",
-            "time_signature": 4,
-            "bars_detected": 87,
-            "sections_count": 13,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 6.16,
-                "label": "A"
-              },
-              {
-                "start_s": 6.16,
-                "end_s": 16.24,
-                "label": "A"
-              },
-              {
-                "start_s": 16.24,
-                "end_s": 22.48,
-                "label": "A"
-              },
-              {
-                "start_s": 22.48,
-                "end_s": 42.36,
-                "label": "B"
-              },
-              {
-                "start_s": 42.36,
-                "end_s": 53.68,
-                "label": "B"
-              },
-              {
-                "start_s": 53.68,
-                "end_s": 65.72,
-                "label": "B"
-              },
-              {
-                "start_s": 65.72,
-                "end_s": 73.68,
-                "label": "B"
-              },
-              {
-                "start_s": 73.68,
-                "end_s": 93.36,
-                "label": "B"
-              },
-              {
-                "start_s": 93.36,
-                "end_s": 108.24,
-                "label": "C"
-              },
-              {
-                "start_s": 108.24,
-                "end_s": 121.84,
-                "label": "D"
-              },
-              {
-                "start_s": 121.84,
-                "end_s": 127.24,
-                "label": "D"
-              },
-              {
-                "start_s": 127.24,
-                "end_s": 136.08,
-                "label": "D"
-              },
-              {
-                "start_s": 136.08,
-                "end_s": 138.8,
-                "label": "A"
-              }
-            ],
-            "labels": {
-              "content:music": 0.923,
-              "genre:metal": 0.833,
-              "arrangement:instrumental": 0.719,
-              "instrument:plucked_string_family": 0.697,
-              "instrument:guitar": 0.668,
-              "genre:techno": 0.508
-            },
-            "terms": [
-              "song",
-              "male vocals",
-              "guitar",
-              "metal",
-              "techno"
-            ],
-            "recommended_loop_start_bar": 18,
-            "recommended_loop_start_s": 27.306,
-            "recommended_loop_end_s": 78.504,
-            "quality_score": 18.59
-          }
-        ]
+        "url": "X:/Projects/GameMusic/Clockwork Courier - main theme.zip",
+        "clip_id": "clockwork-courier-main-theme",
+        "model": "Suno Premier Stem Split (32-bit float 48kHz)",
+        "generated_at": "2026-12-10T22:31:13Z"
       },
-      "files": [],
-      "notes": "Generated 2 takes via Suno MCP (v6) & analyzed via 0-credit audio-analysis:\n- Take 1 (3167b6a2-38ee-4fd3-a7de-bd751bcf6b96): https://suno.com/song/3167b6a2-38ee-4fd3-a7de-bd751bcf6b96 \u2014 139.72s, detected 149.5 BPM, E minor, 87 bars, 10 sections, loop bars 18..50 (27.469s\u201378.984s), score=15.725\n- Take 2 (b86e7145-2dba-4f9c-b41b-49796c94660f): https://suno.com/song/b86e7145-2dba-4f9c-b41b-49796c94660f \u2014 138.8s, detected 150 BPM, E minor, 87 bars, 13 sections, loop bars 18..50 (27.306s\u201378.504s), score=18.59\nSelected for stem split: Take 2 (b86e7145-2dba-4f9c-b41b-49796c94660f)."
+      "files": [
+        {
+          "path": "Media/Audio/Sonic-v001/Export/layer-01.wav",
+          "kind": "Guitar (SW_Music_Guitar_v001)",
+          "sha256": "672e66dad444bd86fe7af7c5f242fe0d60ab6a5945e339b3f993752cfe9a6932"
+        },
+        {
+          "path": "Media/Audio/Sonic-v001/Export/layer-02.wav",
+          "kind": "Synth (SW_Music_Synth_v001)",
+          "sha256": "a319e494536c7e324260f351c5ea6244cdcaac3c4712e0022335354bebfd7196"
+        },
+        {
+          "path": "Media/Audio/Sonic-v001/Export/layer-03.wav",
+          "kind": "Bass (SW_Music_Bass_v001)",
+          "sha256": "b384fb5b9d85fed9c395c2af8cd8cfbe0a4f52616105b6f9793941999dc2a82f"
+        },
+        {
+          "path": "Media/Audio/Sonic-v001/Export/layer-04.wav",
+          "kind": "Drums (SW_Music_Drums_v001)",
+          "sha256": "a4fead10c26cba28a2e8ab25d0d8133e3acebf564715ffb30736ff2d1c9a3f7f"
+        }
+      ],
+      "notes": "Exported 8-bar loop (bars 62-70, 99.20s-112.00s, 12.80s, 614400 frames @ 48kHz 24-bit) via SonicAlchemist export-adaptive.exe with 0.85s fade-in/fade-out clip envelopes (seam_step <= 0.000001). Integrated into /Game/Audio/Music/SW_Music_*_v001 with 4 states (Explore, Tension, Combat, Boss)."
     },
     {
       "track_id": "clockwork-courier-B",

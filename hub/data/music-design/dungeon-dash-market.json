@@ -22,36 +22,26 @@
           "keep": true
         },
         {
+          "name": "Percussion",
+          "stem": "Percussion",
+          "keep": true
+        },
+        {
           "name": "Brass",
           "stem": "Brass",
           "keep": true
         },
         {
-          "name": "Taiko",
-          "stem": "Taiko",
+          "name": "Drums",
+          "stem": "Drums",
           "keep": true
-        },
-        {
-          "name": "Timpani",
-          "stem": "Timpani",
-          "keep": true
-        },
-        {
-          "name": "Cello",
-          "stem": "Cello",
-          "keep": false
-        },
-        {
-          "name": "Choir",
-          "stem": "Choir",
-          "keep": false
         }
       ],
       "stems_requested": [
         "Brass",
-        "Strings",
-        "Taiko",
-        "Timpani"
+        "Drums",
+        "Percussion",
+        "Strings"
       ],
       "states": [
         {
@@ -80,50 +70,34 @@
         }
       ],
       "suno": {
-        "url": "https://suno.com/song/e72a4697-1218-4736-b469-c99f839d1fc6",
-        "clip_id": "e72a4697-1218-4736-b469-c99f839d1fc6",
-        "model": "v6 (MCP audio-create + audio-stems-create mode=twelve)",
-        "generated_at": "2026-11-18T04:32:35Z"
+        "url": "X:/Projects/GameMusic/Dungeon Dash Market - main theme.zip",
+        "clip_id": "dungeon-dash-market-main-theme",
+        "model": "Suno Premier Stem Split (32-bit float 48kHz)",
+        "generated_at": "2026-12-10T22:30:42Z"
       },
       "files": [
         {
-          "path": "X:/Projects/GameMusic/Dungeon-Dash-Market/midi/dungeon-dash-market-take1-percussion.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-01.wav",
+          "kind": "Strings (SW_Music_Strings_v001)",
+          "sha256": "393216087cd21b8290dec3e293dec93ad7cabfcc2ab7d5629dc8c8e45c3d62e6"
         },
         {
-          "path": "X:/Projects/GameMusic/Dungeon-Dash-Market/midi/dungeon-dash-market-take1-drums.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-02.wav",
+          "kind": "Percussion (SW_Music_Percussion_v001)",
+          "sha256": "6fa9f6b25421fe3e6a57caaed2466b6346059baacac35d1d8371ade40b9ccb22"
         },
         {
-          "path": "X:/Projects/GameMusic/Dungeon-Dash-Market/midi/dungeon-dash-market-take1-synth.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-03.wav",
+          "kind": "Brass (SW_Music_Brass_v001)",
+          "sha256": "518391614828dc5fa5c4e5b751c839951df10b64da385ac1c7564e7b481b8805"
         },
         {
-          "path": "X:/Projects/GameMusic/Dungeon-Dash-Market/midi/dungeon-dash-market-take1-keyboard.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Dungeon-Dash-Market/midi/dungeon-dash-market-take1-bass.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Dungeon-Dash-Market/midi/dungeon-dash-market-take1-strings.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Dungeon-Dash-Market/midi/dungeon-dash-market-take1-guitar.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Dungeon-Dash-Market/midi/dungeon-dash-market-take1-brass.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Dungeon-Dash-Market/midi/dungeon-dash-market-take1-woodwinds.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-04.wav",
+          "kind": "Drums (SW_Music_Drums_v001)",
+          "sha256": "5104fcd4f0a37af0217e51d763683fdeb988273b5d06ee19508bf0194dcd7a0d"
         }
       ],
-      "notes": "Generated via Suno MCP (Take 1: e72a4697-1218-4736-b469-c99f839d1fc6, 177.48s; Take 2: 6df00269-8aab-4781-aff6-9861e7005d20, 179.56s). 12-stem Auto Split completed via MCP audio-stems-create (group: stemgrp_a2bd6c44-e2c4-49ca-b9a9-c571dd2c3d04) — Take 1 stems ready in Suno library: strings (815fd25f-8e40-4f49-b921-4971412a2ecb), brass (c0305442-08f4-4f74-981d-4a3446303c8e), drums (1bb8bd84-652b-4e9d-8669-1b27cf117866), percussion (1ab8f5c4-cef0-4f1d-b68e-6eb32fb1d5b7), bass (4ed08e07-6ec8-48b9-afa6-091b7fd3fe05), woodwinds (cb0b6491-d291-42f5-857e-a6ac2f895099)."
+      "notes": "Exported 8-bar loop (bars 61-69, 127.30s-144.00s, 16.70s, 801391 frames @ 48kHz 24-bit) via SonicAlchemist export-adaptive.exe with 0.85s fade-in/fade-out clip envelopes (seam_step <= 0.000003). Integrated into /Game/Audio/Music/SW_Music_*_v001 with 4 states (Explore, Tension, Combat, Boss)."
     },
     {
       "track_id": "dungeon-dash-market-B",
@@ -292,5 +266,6 @@
   "scope": "catalog",
   "recommended_archetype": "dark-fantasy",
   "recommended_setting": "slime dungeon & bustling fantasy shop",
-  "recommendation_reason": "Dungeon slime combat transitioning into timed shop shifts fits orchestral-fantasy tension and release."
+  "recommendation_reason": "Dungeon slime combat transitioning into timed shop shifts fits orchestral-fantasy tension and release.",
+  "sonic_alchemist_project": "dungeon-dash-market-adaptive"
 }

@@ -358,6 +358,12 @@ fn launch_app(id: String, state: State<AppState>) -> Result<Vec<Value>> {
     let root = state.lock().map_err(|e| e.to_string())?.root.clone();
     launchers::launch(&root, &id)
 }
+fn gamecore_data_dir() -> Option<std::path::PathBuf> {
+    std::env::var_os("GAMECORE_DATA_DIR").map(std::path::PathBuf::from).or_else(|| {
+        if cfg!(windows) { Some(std::path::PathBuf::from(r"X:\Projects\ArcoreGameCore\hub\data-local")) }
+        else { std::env::var_os("APPDATA").map(|p| std::path::PathBuf::from(p).join("com.arcore.gamecore")) }
+    })
+}
 fn main() {
     if std::env::args().any(|arg| arg == "--mcp") {
         if let Err(error) = mcp::run() { eprintln!("{error}"); std::process::exit(1); }
@@ -366,9 +372,7 @@ fn main() {
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
         .setup(|app| {
-            let root = std::env::var_os("GAMECORE_DATA_DIR")
-                .map(std::path::PathBuf::from)
-                .unwrap_or(app.path().app_data_dir()?);
+            let root = gamecore_data_dir().unwrap_or(app.path().app_data_dir()?);
             let mut s = Store::open(root).map_err(std::io::Error::other)?;
             s.seed(
                 include_str!("../../data/catalog.json"),

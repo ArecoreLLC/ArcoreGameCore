@@ -22,36 +22,26 @@
           "keep": true
         },
         {
+          "name": "Percussion",
+          "stem": "Percussion",
+          "keep": true
+        },
+        {
           "name": "Brass",
           "stem": "Brass",
           "keep": true
         },
         {
-          "name": "Taiko",
-          "stem": "Taiko",
+          "name": "Drums",
+          "stem": "Drums",
           "keep": true
-        },
-        {
-          "name": "Timpani",
-          "stem": "Timpani",
-          "keep": true
-        },
-        {
-          "name": "Cello",
-          "stem": "Cello",
-          "keep": false
-        },
-        {
-          "name": "Choir",
-          "stem": "Choir",
-          "keep": false
         }
       ],
       "stems_requested": [
         "Brass",
-        "Strings",
-        "Taiko",
-        "Timpani"
+        "Drums",
+        "Percussion",
+        "Strings"
       ],
       "states": [
         {
@@ -80,384 +70,34 @@
         }
       ],
       "suno": {
-        "url": "https://suno.com/song/3fab3bf4-33a8-457e-810b-59e0c3e766bd",
-        "clip_id": "3fab3bf4-33a8-457e-810b-59e0c3e766bd",
-        "stem_group_id": "stemgrp_ba2c7735-5938-4829-9aae-a8cdfb160cd3",
-        "model": "v6 (MCP audio-create + audio-analysis + audio-stems-create mode=twelve)",
-        "generated_at": "2026-11-18T13:56:23Z",
-        "recommended_take": 1,
-        "analysis": {
-          "bpm_detected": 116.6,
-          "key_detected": "G minor",
-          "time_signature": 4,
-          "bars_detected": 72,
-          "recommended_loop_start_bar": 15,
-          "recommended_loop_start_s": 29.524,
-          "recommended_loop_end_s": 95.357,
-          "sections": [
-            {
-              "start_s": 0,
-              "end_s": 8.24,
-              "label": "A"
-            },
-            {
-              "start_s": 8.24,
-              "end_s": 17.2,
-              "label": "A"
-            },
-            {
-              "start_s": 17.2,
-              "end_s": 35.72,
-              "label": "A"
-            },
-            {
-              "start_s": 35.72,
-              "end_s": 48.08,
-              "label": "A"
-            },
-            {
-              "start_s": 48.08,
-              "end_s": 52.24,
-              "label": "A"
-            },
-            {
-              "start_s": 52.24,
-              "end_s": 72.72,
-              "label": "B"
-            },
-            {
-              "start_s": 72.72,
-              "end_s": 88.92,
-              "label": "B"
-            },
-            {
-              "start_s": 88.92,
-              "end_s": 107.48,
-              "label": "B"
-            },
-            {
-              "start_s": 107.48,
-              "end_s": 129.36,
-              "label": "B"
-            },
-            {
-              "start_s": 129.36,
-              "end_s": 136.12,
-              "label": "A"
-            },
-            {
-              "start_s": 136.12,
-              "end_s": 143.8,
-              "label": "B"
-            },
-            {
-              "start_s": 143.8,
-              "end_s": 148,
-              "label": "B"
-            }
-          ],
-          "labels": {
-            "content:music": 0.955,
-            "arrangement:instrumental": 0.955,
-            "instrument:percussion_family": 0.655,
-            "instrument:timpani": 0.614,
-            "instrument:strings_section": 0.601,
-            "texture:orchestral": 0.575
-          },
-          "terms": [
-            "instrumental",
-            "no voice",
-            "timpani",
-            "strings section",
-            "orchestral"
-          ]
-        },
-        "candidates": [
-          {
-            "take": 1,
-            "clip_id": "3fab3bf4-33a8-457e-810b-59e0c3e766bd",
-            "url": "https://suno.com/song/3fab3bf4-33a8-457e-810b-59e0c3e766bd",
-            "liked": false,
-            "duration_s": 148,
-            "bpm_detected": 116.6,
-            "key_detected": "G minor",
-            "time_signature": 4,
-            "bars_detected": 72,
-            "sections_count": 12,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 8.24,
-                "label": "A"
-              },
-              {
-                "start_s": 8.24,
-                "end_s": 17.2,
-                "label": "A"
-              },
-              {
-                "start_s": 17.2,
-                "end_s": 35.72,
-                "label": "A"
-              },
-              {
-                "start_s": 35.72,
-                "end_s": 48.08,
-                "label": "A"
-              },
-              {
-                "start_s": 48.08,
-                "end_s": 52.24,
-                "label": "A"
-              },
-              {
-                "start_s": 52.24,
-                "end_s": 72.72,
-                "label": "B"
-              },
-              {
-                "start_s": 72.72,
-                "end_s": 88.92,
-                "label": "B"
-              },
-              {
-                "start_s": 88.92,
-                "end_s": 107.48,
-                "label": "B"
-              },
-              {
-                "start_s": 107.48,
-                "end_s": 129.36,
-                "label": "B"
-              },
-              {
-                "start_s": 129.36,
-                "end_s": 136.12,
-                "label": "A"
-              },
-              {
-                "start_s": 136.12,
-                "end_s": 143.8,
-                "label": "B"
-              },
-              {
-                "start_s": 143.8,
-                "end_s": 148,
-                "label": "B"
-              }
-            ],
-            "labels": {
-              "content:music": 0.955,
-              "arrangement:instrumental": 0.955,
-              "instrument:percussion_family": 0.655,
-              "instrument:timpani": 0.614,
-              "instrument:strings_section": 0.601,
-              "texture:orchestral": 0.575
-            },
-            "terms": [
-              "instrumental",
-              "no voice",
-              "timpani",
-              "strings section",
-              "orchestral"
-            ],
-            "recommended_loop_start_bar": 15,
-            "recommended_loop_start_s": 29.524,
-            "recommended_loop_end_s": 95.357,
-            "quality_score": 20.51,
-            "midi_files": [
-              {
-                "stem": "guitar",
-                "audio_id": "14b43fae-d7db-4974-b392-4d754a839620",
-                "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-guitar.mid",
-                "tracks": 2,
-                "notes_count": 133
-              },
-              {
-                "stem": "keyboard",
-                "audio_id": "275297a3-bc9e-4aff-afa5-9be6a0adc7fc",
-                "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-keyboard.mid",
-                "tracks": 4,
-                "notes_count": 428
-              },
-              {
-                "stem": "strings",
-                "audio_id": "3de425f2-1497-42ca-b0bc-4e3f3448dc57",
-                "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-strings.mid",
-                "tracks": 1,
-                "notes_count": 2829
-              },
-              {
-                "stem": "woodwinds",
-                "audio_id": "94dde17c-b65b-4504-8bc0-981cde10c24d",
-                "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-woodwinds.mid",
-                "tracks": 7,
-                "notes_count": 365
-              },
-              {
-                "stem": "drums",
-                "audio_id": "98da525e-5648-408e-9490-ebc5143a3465",
-                "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-drums.mid",
-                "tracks": 4,
-                "notes_count": 548
-              },
-              {
-                "stem": "synth",
-                "audio_id": "bbe39357-9bb4-4d0b-bdfc-15b2c8cfbedf",
-                "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-synth.mid",
-                "tracks": 2,
-                "notes_count": 1907
-              },
-              {
-                "stem": "percussion",
-                "audio_id": "e7731f06-87ee-4797-81fa-3902f02ba104",
-                "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-percussion.mid",
-                "tracks": 6,
-                "notes_count": 624
-              },
-              {
-                "stem": "brass",
-                "audio_id": "ebc39c1e-f520-44d2-88be-f3357e9dcaaf",
-                "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-brass.mid",
-                "tracks": 3,
-                "notes_count": 2529
-              },
-              {
-                "stem": "bass",
-                "audio_id": "f891cc5f-3511-4813-add8-fa8c8bf82fc1",
-                "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-bass.mid",
-                "tracks": 2,
-                "notes_count": 240
-              }
-            ]
-          },
-          {
-            "take": 2,
-            "clip_id": "18904881-030a-43a2-94b3-98e6766ebfbb",
-            "url": "https://suno.com/song/18904881-030a-43a2-94b3-98e6766ebfbb",
-            "liked": false,
-            "duration_s": 142.76,
-            "bpm_detected": 117.1,
-            "key_detected": "C minor",
-            "time_signature": 4,
-            "bars_detected": 70,
-            "sections_count": 11,
-            "sections": [
-              {
-                "start_s": 0,
-                "end_s": 8,
-                "label": "A"
-              },
-              {
-                "start_s": 8,
-                "end_s": 31.08,
-                "label": "A"
-              },
-              {
-                "start_s": 31.08,
-                "end_s": 44.44,
-                "label": "A"
-              },
-              {
-                "start_s": 44.44,
-                "end_s": 47.96,
-                "label": "A"
-              },
-              {
-                "start_s": 47.96,
-                "end_s": 66.48,
-                "label": "B"
-              },
-              {
-                "start_s": 66.48,
-                "end_s": 88.08,
-                "label": "B"
-              },
-              {
-                "start_s": 88.08,
-                "end_s": 94.56,
-                "label": "A"
-              },
-              {
-                "start_s": 94.56,
-                "end_s": 113.56,
-                "label": "B"
-              },
-              {
-                "start_s": 113.56,
-                "end_s": 120.56,
-                "label": "B"
-              },
-              {
-                "start_s": 120.56,
-                "end_s": 132.4,
-                "label": "B"
-              },
-              {
-                "start_s": 132.4,
-                "end_s": 142.76,
-                "label": "A"
-              }
-            ],
-            "labels": {
-              "arrangement:instrumental": 0.961,
-              "content:music": 0.953,
-              "instrument:percussion_family": 0.663,
-              "instrument:timpani": 0.598,
-              "texture:orchestral": 0.563
-            },
-            "terms": [
-              "instrumental",
-              "no voice",
-              "timpani",
-              "orchestral"
-            ],
-            "recommended_loop_start_bar": 15,
-            "recommended_loop_start_s": 29.566,
-            "recommended_loop_end_s": 95.129,
-            "quality_score": 20.295
-          }
-        ]
+        "url": "X:/Projects/GameMusic/Pebblekin Command - main theme.zip",
+        "clip_id": "pebblekin-command-main-theme",
+        "model": "Suno Premier Stem Split (32-bit float 48kHz)",
+        "generated_at": "2026-12-10T22:32:00Z"
       },
       "files": [
         {
-          "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-guitar.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-01.wav",
+          "kind": "Strings (SW_Music_Strings_v001)",
+          "sha256": "407534a3db19c25547c0873271e233e41a529ac9507059c5eb7e628de498e4f9"
         },
         {
-          "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-keyboard.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-02.wav",
+          "kind": "Percussion (SW_Music_Percussion_v001)",
+          "sha256": "2b8c2133551765d094540d6a7ed1423a78e14e9271c3f5fffc58079e8aa80386"
         },
         {
-          "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-strings.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-03.wav",
+          "kind": "Brass (SW_Music_Brass_v001)",
+          "sha256": "432800ab020221a73b69d4090970f1e2e356023358a6bbe3e7125dba4badc707"
         },
         {
-          "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-woodwinds.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-drums.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-synth.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-percussion.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-brass.mid",
-          "kind": "midi"
-        },
-        {
-          "path": "X:/Projects/GameMusic/Pebblekin-Command/midi/pebblekin-command-take1-bass.mid",
-          "kind": "midi"
+          "path": "Media/Audio/Sonic-v001/Export/layer-04.wav",
+          "kind": "Drums (SW_Music_Drums_v001)",
+          "sha256": "51c98d73da0e8a6feaab84f7e4723316914a53afcf36a7080ff54b2936a9290a"
         }
       ],
-      "notes": "Generated 2 takes via Suno MCP (v6) & analyzed via 0-credit audio-analysis:\n- Take 1 (3fab3bf4-33a8-457e-810b-59e0c3e766bd): https://suno.com/song/3fab3bf4-33a8-457e-810b-59e0c3e766bd — 148s, detected 116.6 BPM, G minor, 72 bars, 12 sections, loop bars 15..47 (29.524s–95.357s), score=20.51\n- Take 2 (18904881-030a-43a2-94b3-98e6766ebfbb): https://suno.com/song/18904881-030a-43a2-94b3-98e6766ebfbb — 142.76s, detected 117.1 BPM, C minor, 70 bars, 11 sections, loop bars 15..47 (29.566s–95.129s), score=20.295\nSelected for stem split: Take 1 (3fab3bf4-33a8-457e-810b-59e0c3e766bd) | 12-stem Auto Split group: stemgrp_ba2c7735-5938-4829-9aae-a8cdfb160cd3 (complete)."
+      "notes": "Exported 8-bar loop (bars 56-64, 116.87s-133.57s, 16.70s, 801391 frames @ 48kHz 24-bit) via SonicAlchemist export-adaptive.exe with 0.85s fade-in/fade-out clip envelopes (seam_step <= 0.000001). Integrated into /Game/Audio/Music/SW_Music_*_v001 with 4 states (Explore, Tension, Combat, Boss)."
     },
     {
       "track_id": "pebblekin-command-B",
@@ -626,5 +266,6 @@
   "scope": "catalog",
   "recommended_archetype": "dark-fantasy",
   "recommended_setting": "miniature stone-knight valley",
-  "recommendation_reason": "Knights, archers, and healers defending bridge repair against a monster fit heroic fantasy score."
+  "recommendation_reason": "Knights, archers, and healers defending bridge repair against a monster fit heroic fantasy score.",
+  "sonic_alchemist_project": "pebblekin-command-adaptive"
 }
