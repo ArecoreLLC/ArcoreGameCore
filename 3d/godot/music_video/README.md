@@ -139,3 +139,7 @@ Teaser footage uses the immutable original, while the main uses the selected pas
 Export checks continuous audio, output frame timestamps and the intro audio offset. Assets,
 snapshots and validation remain in GameVideo. GameCore still owns the game/recorder workflows;
 ArcoreCut owns presentation settings and export. No wizard stages are duplicated here.
+
+## Offline choreography and editing
+
+See [Beat ring and shot review](beat_ring.md) for the standalone sampler, music trims, motion checks and dialogue preview. These helpers can be used individually without changing recorder settings.
