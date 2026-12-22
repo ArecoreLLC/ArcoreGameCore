@@ -6,7 +6,7 @@ inventory=importlib.util.module_from_spec(spec);spec.loader.exec_module(inventor
 
 class ReuseRegistryTests(unittest.TestCase):
     def test_registry_links_and_status(self):
-        data=json.loads((ROOT/'shared/reusable-modules.json').read_text());ids=set()
+        data=json.loads((ROOT/'shared/reusable-modules.json').read_text(encoding='utf-8'));ids=set()
         for row in data['entries']:
             self.assertNotIn(row['id'],ids);ids.add(row['id'])
             self.assertIn(row['status'],['extracted','existing','candidate'])
@@ -19,18 +19,20 @@ class ReuseRegistryTests(unittest.TestCase):
         capabilities={r['id'] for r in json.loads((ROOT/'hub/data/taxonomy.json').read_text(encoding='utf-8'))}
         projects={r['id']:r for r in json.loads((ROOT/'hub/data/catalog.json').read_text(encoding='utf-8'))}
         for filename,field,guide in [('shared/reusable-modules.json','entries','guide'),('shared/modules.json','modules','documentation')]:
-            rows=json.loads((ROOT/filename).read_text())[field]
+            rows=json.loads((ROOT/filename).read_text(encoding='utf-8'))[field]
             self.assertEqual(len(rows),len({row['id'] for row in rows}))
             for row in rows:
                 self.assertTrue((ROOT/row[guide]).is_file())
                 for name in ['tags','aliases']:
                     self.assertTrue(all(isinstance(term,str) and term.strip() for term in row.get(name,[])))
-                for capability in row.get('capability_ids',[]):self.assertIn(capability,capabilities)
+                for capability in row.get('capability_ids',[]):
+                    with self.subTest(registry=filename, module=row['id'], capability=capability):
+                        self.assertTrue(capability in capabilities, f'Unknown capability {capability!r} in hub taxonomy')
                 for project in row.get('source_project_ids',[]):self.assertIn(project,projects)
                 for ref in row.get('catalog_mechanic_refs',[]):
                     self.assertIn(ref['mechanic_id'],{m['id'] for m in projects[ref['project_id']]['mechanics']})
                 if field=='entries':self.assertTrue(set(row['languages']) <= {'cpp','csharp','gdscript','python'})
-        hub=json.loads((ROOT/'shared/ecosystem.json').read_text())['mcp']['hub']
+        hub=json.loads((ROOT/'shared/ecosystem.json').read_text(encoding='utf-8'))['mcp']['hub']
         self.assertIn('module_search',hub['implemented_tools'])
         self.assertIn('reusable_modules',hub['implemented_tools'])
     def test_source_inventory_never_runs_game(self):

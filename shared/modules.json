@@ -40,7 +40,8 @@
         "shared/cpp/tests/BuoyancyTests.cpp"
       ],
       "known_consumers": [
-        "Flotsam-Citadel"
+        "Flotsam-Citadel",
+        "Tugboat-Tumble"
       ],
       "validation_note": "Test source references only; not a fresh test result. Consumer tests remain game-owned.",
       "capability_ids": [
@@ -339,13 +340,13 @@
     },
     {
       "id": "timed-stacks",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Refreshable capped status stacks with monotonic expiry and consumption",
       "language": "cpp",
       "kind": "header-only",
       "maturity": "pilot",
       "source": "shared/cpp/TimedStacks.h",
-      "sha256": "03db3058664c5b05a6ad2bb4788bd4efe8cf9d5dbace79ef5cd1a3e318df9da7",
+      "sha256": "ba591c6df5b56a03fbf9aca6e2dc96e7c531324e45bf3366b095d95714c31c8f",
       "documentation": "shared/cpp/TimedStacks.md",
       "dependencies": [],
       "tests": [
@@ -442,7 +443,8 @@
       "known_consumers": [
         "Gully-Giants",
         "Scrapshift-Arena",
-        "Skybound-Sabotage"
+        "Skybound-Sabotage",
+        "Tugboat-Tumble"
       ],
       "validation_note": "Portable boundary tests and consumer jump tests; execution evidence is consumer-owned.",
       "capability_ids": [
@@ -763,7 +765,9 @@
       "known_consumers": [
         "Dungeon-Dash-Market",
         "Lantern-Heist",
-        "Skybound-Sabotage"
+        "Skybound-Sabotage",
+        "Tugboat-Tumble",
+        "Scrapshift-Arena"
       ],
       "validation_note": "Consumer-owned build and rendered smoke; no packaged verification.",
       "capability_ids": [
@@ -833,7 +837,7 @@
       ],
       "validation_note": "Synthetic slot tests and consumer automation; no second-game or avoidance validation.",
       "capability_ids": [
-        "formation"
+        "cap-formation-movement"
       ]
     },
     {

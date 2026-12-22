@@ -10,6 +10,10 @@ public:
  int Count(double now) const {
   return std::isfinite(now) && now >= LastMutation && now < ExpiresAt ? CountValue : 0;
  }
+ // Only live stacks have time left. Reads never advance the mutation clock.
+ double Remaining(double now) const {
+  return Count(now) > 0 ? ExpiresAt - now : 0.0;
+ }
  bool Add(double now, double duration, int cap) {
   if (!std::isfinite(now) || now < LastMutation || !std::isfinite(duration)
       || duration <= 0 || cap <= 0 || !std::isfinite(now + duration)) return false;
