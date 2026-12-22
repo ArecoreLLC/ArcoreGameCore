@@ -83,7 +83,12 @@ def validate(root):
         if not doc.is_file():
             errors.append(f'missing document: {doc.relative_to(root)}')
             continue
-        for target in re.findall(r'\[[^\]]*\]\(([^\s)]+)\)', doc.read_text(encoding='utf-8')):
+        try:
+            content = doc.read_text(encoding='utf-8')
+        except UnicodeDecodeError as exc:
+            errors.append(f'{doc.relative_to(root)}: invalid UTF-8 at byte {exc.start}')
+            continue
+        for target in re.findall(r'\[[^\]]*\]\(([^\s)]+)\)', content):
             if re.match(r'^[a-zA-Z][a-zA-Z0-9+.-]*:', target) or target.startswith('#'):
                 continue
             path = (doc.parent / target.split('#', 1)[0]).resolve()

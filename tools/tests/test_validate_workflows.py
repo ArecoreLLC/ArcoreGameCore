@@ -78,6 +78,17 @@ class ScaffoldValidationTests(unittest.TestCase):
             f.write('\n[broken](missing.md)\n')
         self.assertTrue(any('broken local link' in e for e in validator.validate(self.root)))
 
+    def test_invalid_utf8_reports_file_and_keeps_validating(self):
+        (self.root / '2d/legacy.md').write_bytes(b'Heading \x97 text')
+        (self.root / '3d/links.md').write_text('[broken](missing.md)', encoding='utf-8')
+        result = subprocess.run([sys.executable, str(SCRIPT), '--root', str(self.root)],
+                                capture_output=True, text=True)
+        self.assertEqual(result.returncode, 1)
+        report = json.loads(result.stdout)
+        self.assertEqual(report['status'], 'failed')
+        self.assertIn(f"{Path('2d/legacy.md')}: invalid UTF-8 at byte 8", report['errors'])
+        self.assertTrue(any('broken local link: missing.md' in e for e in report['errors']))
+
     def test_missing_workflow(self):
         # Drop a required workflow by id; the last entry may be an optional one.
         self.mutate_index(lambda d: d.update(workflows=[w for w in d['workflows'] if w['id'] != 'phaser-to-godot']))
