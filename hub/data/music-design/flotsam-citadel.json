@@ -70,7 +70,7 @@
         }
       ],
       "suno": {
-        "url": "X:/Projects/GameMusic/Flotsam Citadel - main theme.zip",
+        "url": "U:/Assets/GameMusic/_theme-zips/Flotsam Citadel - main theme.zip",
         "clip_id": "flotsam-citadel-main-theme",
         "model": "Suno Premier Stem Split (32-bit float 48kHz)",
         "generated_at": "2026-12-10T22:30:10Z"

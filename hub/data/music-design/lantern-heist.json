@@ -77,7 +77,7 @@
         }
       ],
       "suno": {
-        "url": "X:/Projects/GameMusic/Lantern Heist - main theme.zip",
+        "url": "U:/Assets/GameMusic/_theme-zips/Lantern Heist - main theme.zip",
         "clip_id": "lantern-heist-main-theme",
         "model": "Suno Premier Stem Split (32-bit float 48kHz)",
         "generated_at": "2026-12-10T22:31:48Z"
